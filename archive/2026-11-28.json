@@ -1,11 +1,11 @@
 {
   "date": "2026-11-28",
-  "fetched_at": "2026-11-28T12:36:48.414931+00:00",
+  "fetched_at": "2026-11-28T22:22:24.620760+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 59238,
-      "usd_24h_change": -3.71,
-      "usd_market_cap": 1191747526937.2378,
+      "usd": 59314,
+      "usd_24h_change": -0.62,
+      "usd_market_cap": 1194413042179.0813,
       "spark": [
         77838.81,
         77275.05,
@@ -37,13 +37,13 @@
         60374.15,
         60510.4,
         59871.67,
-        59234.08
+        59313.56
       ]
     },
     "ethereum": {
-      "usd": 1648.72,
-      "usd_24h_change": -4.17,
-      "usd_market_cap": 201565948449.83322,
+      "usd": 1643.48,
+      "usd_24h_change": -0.82,
+      "usd_market_cap": 201006158074.44644,
       "spark": [
         2249.48,
         2242.5,
@@ -75,13 +75,13 @@
         1690.52,
         1687.92,
         1661.11,
-        1648.63
+        1643.18
       ]
     },
     "solana": {
-      "usd": 70.86,
-      "usd_24h_change": -3.02,
-      "usd_market_cap": 41973753023.91412,
+      "usd": 70.39,
+      "usd_24h_change": -1.55,
+      "usd_market_cap": 41629168803.52682,
       "spark": [
         95.47,
         96.25,
@@ -113,7 +113,7 @@
         70.38,
         70.97,
         71.59,
-        70.85
+        70.39
       ]
     }
   },
@@ -122,15 +122,11 @@
     "author": "Aristophanes"
   },
   "nasa": {
-    "title": "NASA Science",
-    "explanation": "Get out your red/blue glasses and check out this stereo scene from Taurus-Littrow valley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17's Lunar Rover in the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be able to watch the Lunar Module's ascent stage liftoff via the rover's TV camera, this parking place was also known as the VIP Site. Fifty years ago, in December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evans orbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmitt are still the last to walk (or drive) on the Moon.Tomorrow's picture: dark cloud\t\t\t\t\t\t",
-    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-    "media_type": "image",
-    "thumbnail_url": null
+    "error": "HTTP Error 500: Internal Server Error"
   },
   "car_news": {
-    "headline": "Michael Schumacher\u2019s Porsche Carrera GT Is Going to Auction With A Remarkable Paper Trail",
-    "url": "https://www.motor1.com/news/817030/michael-schumacher-porsche-carrera-gt/",
+    "headline": "A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell",
+    "url": "https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

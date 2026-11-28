@@ -43,13 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,238 | -3.71% |
-| Ethereum | $1,648.72 | -4.17% |
-| Solana | $70.86 | -3.02% |
+| Bitcoin | $59,314 | -0.62% |
+| Ethereum | $1,643.48 | -0.82% |
+| Solana | $70.39 | -1.55% |
 
-**🔭 NASA:** [NASA Science](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)
-
-**🚗 Car news:** [Michael Schumacher’s Porsche Carrera GT Is Going to Auction With A Remarkable Paper Trail](https://www.motor1.com/news/817030/michael-schumacher-porsche-carrera-gt/)
+**🚗 Car news:** [A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell](https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/)
 
 **📜 On this day, 587:** Treaty of Andelot: King Guntram of Burgundy recognizes Childebert II as his heir. — [Treaty of Andelot](https://en.wikipedia.org/wiki/Treaty_of_Andelot)
 
