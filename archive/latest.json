@@ -1,13 +1,12 @@
 {
-  "date": "2026-11-28",
-  "fetched_at": "2026-11-28T22:22:24.620760+00:00",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T12:50:35.853129+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 59314,
-      "usd_24h_change": -0.62,
-      "usd_market_cap": 1194413042179.0813,
+      "usd": 58782,
+      "usd_24h_change": -0.64,
+      "usd_market_cap": 1182320494530.7769,
       "spark": [
-        77838.81,
         77275.05,
         77520.89,
         78293.84,
@@ -37,15 +36,15 @@
         60374.15,
         60510.4,
         59871.67,
-        59313.56
+        59331.45,
+        58861.78
       ]
     },
     "ethereum": {
-      "usd": 1643.48,
-      "usd_24h_change": -0.82,
-      "usd_market_cap": 201006158074.44644,
+      "usd": 1633.02,
+      "usd_24h_change": -0.8,
+      "usd_market_cap": 199657091596.42932,
       "spark": [
-        2249.48,
         2242.5,
         2254.13,
         2273.92,
@@ -75,15 +74,15 @@
         1690.52,
         1687.92,
         1661.11,
-        1643.18
+        1646.13,
+        1634.48
       ]
     },
     "solana": {
-      "usd": 70.39,
-      "usd_24h_change": -1.55,
-      "usd_market_cap": 41629168803.52682,
+      "usd": 70.42,
+      "usd_24h_change": -0.49,
+      "usd_market_cap": 41716245063.04401,
       "spark": [
-        95.47,
         96.25,
         95.42,
         94.48,
@@ -113,13 +112,14 @@
         70.38,
         70.97,
         71.59,
-        70.39
+        70.46,
+        70.49
       ]
     }
   },
   "quote": {
-    "text": "High thoughts must have high language.",
-    "author": "Aristophanes"
+    "text": "My definition of success is control.",
+    "author": "Kenneth Branagh"
   },
   "nasa": {
     "error": "HTTP Error 500: Internal Server Error"
@@ -130,10 +130,10 @@
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 587,
-    "text": "Treaty of Andelot: King Guntram of Burgundy recognizes Childebert II as his heir.",
-    "title": "Treaty of Andelot",
-    "url": "https://en.wikipedia.org/wiki/Treaty_of_Andelot"
+    "year": 528,
+    "text": "Antioch suffers its second major earthquake in two years, killing thousands and destroying its remaining edifice.",
+    "title": "528 Antioch earthquake",
+    "url": "https://en.wikipedia.org/wiki/528_Antioch_earthquake"
   },
   "github": {
     "login": "Deadsunx",

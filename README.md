@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-11-28
+### 📅 Latest snapshot — 2026-11-29
 
-> *"High thoughts must have high language."* — **Aristophanes**
+> *"My definition of success is control."* — **Kenneth Branagh**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,314 | -0.62% |
-| Ethereum | $1,643.48 | -0.82% |
-| Solana | $70.39 | -1.55% |
+| Bitcoin | $58,782 | -0.64% |
+| Ethereum | $1,633.02 | -0.8% |
+| Solana | $70.42 | -0.49% |
 
 **🚗 Car news:** [A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell](https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/)
 
-**📜 On this day, 587:** Treaty of Andelot: King Guntram of Burgundy recognizes Childebert II as his heir. — [Treaty of Andelot](https://en.wikipedia.org/wiki/Treaty_of_Andelot)
+**📜 On this day, 528:** Antioch suffers its second major earthquake in two years, killing thousands and destroying its remaining edifice. — [528 Antioch earthquake](https://en.wikipedia.org/wiki/528_Antioch_earthquake)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
