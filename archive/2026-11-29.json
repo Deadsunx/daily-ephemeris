@@ -1,11 +1,11 @@
 {
   "date": "2026-11-29",
-  "fetched_at": "2026-11-29T12:50:35.853129+00:00",
+  "fetched_at": "2026-11-29T22:28:09.086267+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 58782,
-      "usd_24h_change": -0.64,
-      "usd_market_cap": 1182320494530.7769,
+      "usd": 59421,
+      "usd_24h_change": 0.2,
+      "usd_market_cap": 1195430688062.7463,
       "spark": [
         77275.05,
         77520.89,
@@ -37,13 +37,13 @@
         60510.4,
         59871.67,
         59331.45,
-        58861.78
+        59433.61
       ]
     },
     "ethereum": {
-      "usd": 1633.02,
-      "usd_24h_change": -0.8,
-      "usd_market_cap": 199657091596.42932,
+      "usd": 1639.11,
+      "usd_24h_change": -0.27,
+      "usd_market_cap": 200376542750.67627,
       "spark": [
         2242.5,
         2254.13,
@@ -75,13 +75,13 @@
         1687.92,
         1661.11,
         1646.13,
-        1634.48
+        1639.4
       ]
     },
     "solana": {
       "usd": 70.42,
-      "usd_24h_change": -0.49,
-      "usd_market_cap": 41716245063.04401,
+      "usd_24h_change": 0.01,
+      "usd_market_cap": 41714233191.78366,
       "spark": [
         96.25,
         95.42,
@@ -113,7 +113,7 @@
         70.97,
         71.59,
         70.46,
-        70.49
+        70.42
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 500: Internal Server Error"
   },
   "car_news": {
-    "headline": "A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell",
-    "url": "https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/",
+    "headline": "McLaren Sues Gordon Murray Over Copied Car Designs",
+    "url": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

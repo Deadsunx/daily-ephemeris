@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $58,782 | -0.64% |
-| Ethereum | $1,633.02 | -0.8% |
-| Solana | $70.42 | -0.49% |
+| Bitcoin | $59,421 | +0.2% |
+| Ethereum | $1,639.11 | -0.27% |
+| Solana | $70.42 | +0.01% |
 
-**🚗 Car news:** [A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell](https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/)
+**🚗 Car news:** [McLaren Sues Gordon Murray Over Copied Car Designs](https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/)
 
 **📜 On this day, 528:** Antioch suffers its second major earthquake in two years, killing thousands and destroying its remaining edifice. — [528 Antioch earthquake](https://en.wikipedia.org/wiki/528_Antioch_earthquake)
 
