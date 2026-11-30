@@ -35,21 +35,23 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-11-29
+### 📅 Latest snapshot — 2026-11-30
 
-> *"My definition of success is control."* — **Kenneth Branagh**
+> *"One never does wrong by doing right."* — **Norman Vincent Peale**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,421 | +0.2% |
-| Ethereum | $1,639.11 | -0.27% |
-| Solana | $70.42 | +0.01% |
+| Bitcoin | $59,293 | -1.16% |
+| Ethereum | $1,645.16 | -0.91% |
+| Solana | $70.96 | -1.44% |
 
-**🚗 Car news:** [McLaren Sues Gordon Murray Over Copied Car Designs](https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs/)
+**🔭 NASA:** [NASA Science](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)
 
-**📜 On this day, 528:** Antioch suffers its second major earthquake in two years, killing thousands and destroying its remaining edifice. — [528 Antioch earthquake](https://en.wikipedia.org/wiki/528_Antioch_earthquake)
+**🚗 Car news:** [The 2026 Motor1 Awards Are Here. Meet This Year's Finalists](https://www.motor1.com/news/817084/motor1-best-cars-2026/)
+
+**📜 On this day, 883:** Abu al Abbas celebrates a victory parade in Bagdhad following the suppression of the Zanj Rebellion, the largest slave revolt in the Arab world. — [Al-Mu'tadid](https://en.wikipedia.org/wiki/Al-Mu'tadid)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
