@@ -1,13 +1,12 @@
 {
-  "date": "2026-11-30",
-  "fetched_at": "2026-11-30T14:46:15.027770+00:00",
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-01T06:24:57.619008+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 59293,
-      "usd_24h_change": -1.16,
-      "usd_market_cap": 1192842553947.6167,
+      "usd": 60327,
+      "usd_24h_change": 0.49,
+      "usd_market_cap": 1213763457127.1206,
       "spark": [
-        77520.89,
         78293.84,
         76709.41,
         77384.59,
@@ -37,15 +36,15 @@
         59871.67,
         59331.45,
         59962.54,
-        59292.52
+        59551.73,
+        60299.25
       ]
     },
     "ethereum": {
-      "usd": 1645.16,
-      "usd_24h_change": -0.91,
-      "usd_market_cap": 201170562070.3138,
+      "usd": 1694.17,
+      "usd_24h_change": 1.52,
+      "usd_market_cap": 207144216629.29718,
       "spark": [
-        2254.13,
         2273.92,
         2250.22,
         2273.63,
@@ -75,15 +74,15 @@
         1661.11,
         1646.13,
         1654.84,
-        1645.26
+        1663.67,
+        1693.56
       ]
     },
     "solana": {
-      "usd": 70.96,
-      "usd_24h_change": -1.44,
-      "usd_market_cap": 42056564263.80732,
+      "usd": 73.16,
+      "usd_24h_change": 2.04,
+      "usd_market_cap": 43352682987.10604,
       "spark": [
-        95.42,
         94.48,
         91.84,
         92.78,
@@ -113,31 +112,28 @@
         71.59,
         70.46,
         71.32,
-        70.98
+        72.48,
+        73.13
       ]
     }
   },
   "quote": {
-    "text": "One never does wrong by doing right.",
-    "author": "Norman Vincent Peale"
+    "text": "He who knows how to wait need make no concessions.",
+    "author": "Sigmund Freud"
   },
   "nasa": {
-    "title": "NASA Science",
-    "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
-    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-    "media_type": "image",
-    "thumbnail_url": null
+    "error": "HTTP Error 500: Internal Server Error"
   },
   "car_news": {
-    "headline": "The 2026 Motor1 Awards Are Here. Meet This Year's Finalists",
-    "url": "https://www.motor1.com/news/817084/motor1-best-cars-2026/",
+    "headline": "BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait",
+    "url": "https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 883,
-    "text": "Abu al Abbas celebrates a victory parade in Bagdhad following the suppression of the Zanj Rebellion, the largest slave revolt in the Arab world.",
-    "title": "Al-Mu'tadid",
-    "url": "https://en.wikipedia.org/wiki/Al-Mu'tadid"
+    "year": 800,
+    "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III.",
+    "title": "Apostolic Palace",
+    "url": "https://en.wikipedia.org/wiki/Apostolic_Palace"
   },
   "github": {
     "login": "Deadsunx",

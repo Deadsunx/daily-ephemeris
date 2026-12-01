@@ -35,23 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-11-30
+### 📅 Latest snapshot — 2026-12-01
 
-> *"One never does wrong by doing right."* — **Norman Vincent Peale**
+> *"He who knows how to wait need make no concessions."* — **Sigmund Freud**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,293 | -1.16% |
-| Ethereum | $1,645.16 | -0.91% |
-| Solana | $70.96 | -1.44% |
+| Bitcoin | $60,327 | +0.49% |
+| Ethereum | $1,694.17 | +1.52% |
+| Solana | $73.16 | +2.04% |
 
-**🔭 NASA:** [NASA Science](https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png)
+**🚗 Car news:** [BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait](https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/)
 
-**🚗 Car news:** [The 2026 Motor1 Awards Are Here. Meet This Year's Finalists](https://www.motor1.com/news/817084/motor1-best-cars-2026/)
-
-**📜 On this day, 883:** Abu al Abbas celebrates a victory parade in Bagdhad following the suppression of the Zanj Rebellion, the largest slave revolt in the Arab world. — [Al-Mu'tadid](https://en.wikipedia.org/wiki/Al-Mu'tadid)
+**📜 On this day, 800:** A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III. — [Apostolic Palace](https://en.wikipedia.org/wiki/Apostolic_Palace)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
