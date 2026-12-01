@@ -1,11 +1,11 @@
 {
   "date": "2026-12-01",
-  "fetched_at": "2026-12-01T06:24:57.619008+00:00",
+  "fetched_at": "2026-12-01T22:06:54.332104+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 60327,
-      "usd_24h_change": 0.49,
-      "usd_market_cap": 1213763457127.1206,
+      "usd": 60255,
+      "usd_24h_change": 2.12,
+      "usd_market_cap": 1212368698918.7156,
       "spark": [
         78293.84,
         76709.41,
@@ -37,13 +37,13 @@
         59331.45,
         59962.54,
         59551.73,
-        60299.25
+        60254.58
       ]
     },
     "ethereum": {
-      "usd": 1694.17,
-      "usd_24h_change": 1.52,
-      "usd_market_cap": 207144216629.29718,
+      "usd": 1676.47,
+      "usd_24h_change": 1.87,
+      "usd_market_cap": 204979768387.56842,
       "spark": [
         2273.92,
         2250.22,
@@ -75,13 +75,13 @@
         1646.13,
         1654.84,
         1663.67,
-        1693.56
+        1677.05
       ]
     },
     "solana": {
-      "usd": 73.16,
-      "usd_24h_change": 2.04,
-      "usd_market_cap": 43352682987.10604,
+      "usd": 73.03,
+      "usd_24h_change": 2.23,
+      "usd_market_cap": 43277378767.40227,
       "spark": [
         94.48,
         91.84,
@@ -113,7 +113,7 @@
         70.46,
         71.32,
         72.48,
-        73.13
+        73.07
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Sigmund Freud"
   },
   "nasa": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait",
-    "url": "https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/",
+    "headline": "Nissan Can't Decide What To Call Its Next SUV",
+    "url": "https://www.motor1.com/news/817425/nissan-cant-decide-name-new-suv/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
@@ -136,13 +136,6 @@
     "url": "https://en.wikipedia.org/wiki/Apostolic_Palace"
   },
   "github": {
-    "login": "Deadsunx",
-    "name": "Oumar Tirera",
-    "public_repos": 11,
-    "followers": 7,
-    "following": 11,
-    "created_at": "2022-05-12T17:33:47Z",
-    "html_url": "https://github.com/Deadsunx",
-    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
+    "error": "HTTP Error 403: rate limit exceeded"
   }
 }

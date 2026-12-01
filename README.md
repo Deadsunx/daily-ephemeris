@@ -43,14 +43,12 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $60,327 | +0.49% |
-| Ethereum | $1,694.17 | +1.52% |
-| Solana | $73.16 | +2.04% |
+| Bitcoin | $60,255 | +2.12% |
+| Ethereum | $1,676.47 | +1.87% |
+| Solana | $73.03 | +2.23% |
 
-**🚗 Car news:** [BMW Alpina's V12 Is Reportedly Coming, But You'll Have to Wait](https://www.motor1.com/news/817277/alpine-could-revive-v12-engine/)
+**🚗 Car news:** [Nissan Can't Decide What To Call Its Next SUV](https://www.motor1.com/news/817425/nissan-cant-decide-name-new-suv/)
 
 **📜 On this day, 800:** A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III. — [Apostolic Palace](https://en.wikipedia.org/wiki/Apostolic_Palace)
-
-**🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
 <!-- LATEST:END -->
