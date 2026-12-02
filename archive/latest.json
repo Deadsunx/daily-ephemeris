@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-01",
-  "fetched_at": "2026-12-01T22:06:54.332104+00:00",
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T13:33:37.684081+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 60255,
-      "usd_24h_change": 2.12,
-      "usd_market_cap": 1212368698918.7156,
+      "usd": 59831,
+      "usd_24h_change": -1.71,
+      "usd_market_cap": 1203639775305.9722,
       "spark": [
-        78293.84,
         76709.41,
         77384.59,
         80442.71,
@@ -37,15 +36,15 @@
         59331.45,
         59962.54,
         59551.73,
-        60254.58
+        59632.82,
+        59882.37
       ]
     },
     "ethereum": {
-      "usd": 1676.47,
-      "usd_24h_change": 1.87,
-      "usd_market_cap": 204979768387.56842,
+      "usd": 1679.11,
+      "usd_24h_change": -1.64,
+      "usd_market_cap": 205307651909.9681,
       "spark": [
-        2273.92,
         2250.22,
         2273.63,
         2423.08,
@@ -75,15 +74,15 @@
         1646.13,
         1654.84,
         1663.67,
-        1677.05
+        1661.87,
+        1679.54
       ]
     },
     "solana": {
-      "usd": 73.03,
-      "usd_24h_change": 2.23,
-      "usd_market_cap": 43277378767.40227,
+      "usd": 72.31,
+      "usd_24h_change": -1.5,
+      "usd_market_cap": 42839456444.046715,
       "spark": [
-        94.48,
         91.84,
         92.78,
         95.51,
@@ -113,29 +112,37 @@
         70.46,
         71.32,
         72.48,
-        73.07
+        72.41,
+        72.32
       ]
     }
   },
   "quote": {
-    "text": "He who knows how to wait need make no concessions.",
-    "author": "Sigmund Freud"
+    "text": "Absurdity is the ecstasy of intellectualism.",
+    "author": "Criss Jami"
   },
   "nasa": {
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Nissan Can't Decide What To Call Its Next SUV",
-    "url": "https://www.motor1.com/news/817425/nissan-cant-decide-name-new-suv/",
+    "headline": "This 1994 Chevy S-10 Has Just 36,000 Miles And Looks Brand New",
+    "url": "https://www.motor1.com/news/817511/1994-chevrolet-s-10-sale/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 800,
-    "text": "A council is convened in the Vatican, at which Charlemagne is to judge the accusations against Pope Leo III.",
-    "title": "Apostolic Palace",
-    "url": "https://en.wikipedia.org/wiki/Apostolic_Palace"
+    "year": 1244,
+    "text": "Pope Innocent IV arrives at Lyon for the First Council of Lyon.",
+    "title": "Pope Innocent IV",
+    "url": "https://en.wikipedia.org/wiki/Pope_Innocent_IV"
   },
   "github": {
-    "error": "HTTP Error 403: rate limit exceeded"
+    "login": "Deadsunx",
+    "name": "Oumar Tirera",
+    "public_repos": 11,
+    "followers": 7,
+    "following": 11,
+    "created_at": "2022-05-12T17:33:47Z",
+    "html_url": "https://github.com/Deadsunx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
   }
 }
