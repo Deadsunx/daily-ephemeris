@@ -1,11 +1,11 @@
 {
   "date": "2026-12-03",
-  "fetched_at": "2026-12-03T03:20:33.167980+00:00",
+  "fetched_at": "2026-12-03T17:49:18.757342+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 59295,
-      "usd_24h_change": -0.67,
-      "usd_market_cap": 1193017144267.4207,
+      "usd": 52973,
+      "usd_24h_change": -10.92,
+      "usd_market_cap": 1065798473953.326,
       "spark": [
         77384.59,
         80442.71,
@@ -37,13 +37,13 @@
         59551.73,
         59632.82,
         58890.49,
-        59301.91
+        52994.55
       ]
     },
     "ethereum": {
-      "usd": 1659.4,
-      "usd_24h_change": -0.12,
-      "usd_market_cap": 202882466998.67722,
+      "usd": 1601.17,
+      "usd_24h_change": -3.93,
+      "usd_market_cap": 195969903158.30148,
       "spark": [
         2273.63,
         2423.08,
@@ -75,13 +75,13 @@
         1663.67,
         1661.87,
         1645.41,
-        1659.24
+        1600.45
       ]
     },
     "solana": {
-      "usd": 70.97,
-      "usd_24h_change": -1.82,
-      "usd_market_cap": 42075322660.095184,
+      "usd": 67.95,
+      "usd_24h_change": -5.83,
+      "usd_market_cap": 40271974595.03443,
       "spark": [
         92.78,
         95.51,
@@ -113,7 +113,7 @@
         72.48,
         72.41,
         70.46,
-        70.97
+        67.92
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "The Future Of Trucking Might Not Even Have A Driver's Cab",
-    "url": "https://www.motor1.com/news/817554/humble-hauler-autonmous-electric-semi-truck/",
+    "headline": "Stellantis Bombs Crash Test As Fiat Fastback Gets Zero Stars",
+    "url": "https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

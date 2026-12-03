@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,295 | -0.67% |
-| Ethereum | $1,659.4 | -0.12% |
-| Solana | $70.97 | -1.82% |
+| Bitcoin | $52,973 | -10.92% |
+| Ethereum | $1,601.17 | -3.93% |
+| Solana | $67.95 | -5.83% |
 
-**🚗 Car news:** [The Future Of Trucking Might Not Even Have A Driver's Cab](https://www.motor1.com/news/817554/humble-hauler-autonmous-electric-semi-truck/)
+**🚗 Car news:** [Stellantis Bombs Crash Test As Fiat Fastback Gets Zero Stars](https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/)
 
 **📜 On this day, 915:** Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date). — [Pope John X](https://en.wikipedia.org/wiki/Pope_John_X)
 
