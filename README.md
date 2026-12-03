@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-02
+### 📅 Latest snapshot — 2026-12-03
 
-> *"Absurdity is the ecstasy of intellectualism."* — **Criss Jami**
+> *"The greatest value of a picture is when it forces us to notice what we never expected to see."* — **John Tukey**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $59,831 | -1.71% |
-| Ethereum | $1,679.11 | -1.64% |
-| Solana | $72.31 | -1.5% |
+| Bitcoin | $59,295 | -0.67% |
+| Ethereum | $1,659.4 | -0.12% |
+| Solana | $70.97 | -1.82% |
 
-**🚗 Car news:** [This 1994 Chevy S-10 Has Just 36,000 Miles And Looks Brand New](https://www.motor1.com/news/817511/1994-chevrolet-s-10-sale/)
+**🚗 Car news:** [The Future Of Trucking Might Not Even Have A Driver's Cab](https://www.motor1.com/news/817554/humble-hauler-autonmous-electric-semi-truck/)
 
-**📜 On this day, 1244:** Pope Innocent IV arrives at Lyon for the First Council of Lyon. — [Pope Innocent IV](https://en.wikipedia.org/wiki/Pope_Innocent_IV)
+**📜 On this day, 915:** Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date). — [Pope John X](https://en.wikipedia.org/wiki/Pope_John_X)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
