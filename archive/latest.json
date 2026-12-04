@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-03",
-  "fetched_at": "2026-12-03T17:49:18.757342+00:00",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T04:55:03.202893+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 52973,
-      "usd_24h_change": -10.92,
-      "usd_market_cap": 1065798473953.326,
+      "usd": 51746,
+      "usd_24h_change": -11.85,
+      "usd_market_cap": 1040992240974.6324,
       "spark": [
-        77384.59,
         80442.71,
         76005.51,
         75775.28,
@@ -37,15 +36,15 @@
         59551.73,
         59632.82,
         58890.49,
-        52994.55
+        52885.58,
+        51745.72
       ]
     },
     "ethereum": {
-      "usd": 1601.17,
-      "usd_24h_change": -3.93,
-      "usd_market_cap": 195969903158.30148,
+      "usd": 1575.03,
+      "usd_24h_change": -4.43,
+      "usd_market_cap": 192560390090.60568,
       "spark": [
-        2273.63,
         2423.08,
         2235.77,
         2236.28,
@@ -75,15 +74,15 @@
         1663.67,
         1661.87,
         1645.41,
-        1600.45
+        1614.5,
+        1575.03
       ]
     },
     "solana": {
-      "usd": 67.95,
-      "usd_24h_change": -5.83,
-      "usd_market_cap": 40271974595.03443,
+      "usd": 67.56,
+      "usd_24h_change": -4.42,
+      "usd_market_cap": 40056407016.94867,
       "spark": [
-        92.78,
         95.51,
         89.23,
         90.06,
@@ -113,27 +112,28 @@
         72.48,
         72.41,
         70.46,
-        67.92
+        68.79,
+        67.56
       ]
     }
   },
   "quote": {
-    "text": "The greatest value of a picture is when it forces us to notice what we never expected to see.",
-    "author": "John Tukey"
+    "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
+    "author": "Miguel de Cervantes"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Stellantis Bombs Crash Test As Fiat Fastback Gets Zero Stars",
-    "url": "https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/",
+    "headline": "This Rare Porsche 911 GT3 Touring Is Limited To Just 10 Cars",
+    "url": "https://www.motor1.com/news/817711/porsche-911-gt3-touring-limited-faltech/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 915,
-    "text": "Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date).",
-    "title": "Pope John X",
-    "url": "https://en.wikipedia.org/wiki/Pope_John_X"
+    "year": 771,
+    "text": "Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom.",
+    "title": "Austrasia",
+    "url": "https://en.wikipedia.org/wiki/Austrasia"
   },
   "github": {
     "login": "Deadsunx",

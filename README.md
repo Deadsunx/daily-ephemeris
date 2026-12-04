@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-03
+### 📅 Latest snapshot — 2026-12-04
 
-> *"The greatest value of a picture is when it forces us to notice what we never expected to see."* — **John Tukey**
+> *"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."* — **Miguel de Cervantes**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $52,973 | -10.92% |
-| Ethereum | $1,601.17 | -3.93% |
-| Solana | $67.95 | -5.83% |
+| Bitcoin | $51,746 | -11.85% |
+| Ethereum | $1,575.03 | -4.43% |
+| Solana | $67.56 | -4.42% |
 
-**🚗 Car news:** [Stellantis Bombs Crash Test As Fiat Fastback Gets Zero Stars](https://www.motor1.com/news/817620/fiat-fastback-crash-test-zero-stars/)
+**🚗 Car news:** [This Rare Porsche 911 GT3 Touring Is Limited To Just 10 Cars](https://www.motor1.com/news/817711/porsche-911-gt3-touring-limited-faltech/)
 
-**📜 On this day, 915:** Pope John X crowns Berengar I of Italy as Holy Roman Emperor (probable date). — [Pope John X](https://en.wikipedia.org/wiki/Pope_John_X)
+**📜 On this day, 771:** Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom. — [Austrasia](https://en.wikipedia.org/wiki/Austrasia)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
