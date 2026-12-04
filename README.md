@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $51,746 | -11.85% |
-| Ethereum | $1,575.03 | -4.43% |
-| Solana | $67.56 | -4.42% |
+| Bitcoin | $45,950 | -14.37% |
+| Ethereum | $1,404.91 | -13.81% |
+| Solana | $56.44 | -19.03% |
 
-**🚗 Car news:** [This Rare Porsche 911 GT3 Touring Is Limited To Just 10 Cars](https://www.motor1.com/news/817711/porsche-911-gt3-touring-limited-faltech/)
+**🚗 Car news:** [Toyota's Baby Land Cruiser Gets A Lot More Torque](https://www.motor1.com/news/817799/toyota-land-cruiser-fj-diesel/)
 
 **📜 On this day, 771:** Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom. — [Austrasia](https://en.wikipedia.org/wiki/Austrasia)
 

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-04T04:55:03.202893+00:00",
+  "fetched_at": "2026-12-04T22:58:52.887311+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 51746,
-      "usd_24h_change": -11.85,
-      "usd_market_cap": 1040992240974.6324,
+      "usd": 45950,
+      "usd_24h_change": -14.37,
+      "usd_market_cap": 923123822016.7705,
       "spark": [
         80442.71,
         76005.51,
@@ -37,13 +37,13 @@
         59632.82,
         58890.49,
         52885.58,
-        51745.72
+        45884.79
       ]
     },
     "ethereum": {
-      "usd": 1575.03,
-      "usd_24h_change": -4.43,
-      "usd_market_cap": 192560390090.60568,
+      "usd": 1404.91,
+      "usd_24h_change": -13.81,
+      "usd_market_cap": 171628399599.72644,
       "spark": [
         2423.08,
         2235.77,
@@ -75,13 +75,13 @@
         1661.87,
         1645.41,
         1614.5,
-        1575.03
+        1404.98
       ]
     },
     "solana": {
-      "usd": 67.56,
-      "usd_24h_change": -4.42,
-      "usd_market_cap": 40056407016.94867,
+      "usd": 56.44,
+      "usd_24h_change": -19.03,
+      "usd_market_cap": 33461393699.671967,
       "spark": [
         95.51,
         89.23,
@@ -113,7 +113,7 @@
         72.41,
         70.46,
         68.79,
-        67.56
+        56.5
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Miguel de Cervantes"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "This Rare Porsche 911 GT3 Touring Is Limited To Just 10 Cars",
-    "url": "https://www.motor1.com/news/817711/porsche-911-gt3-touring-limited-faltech/",
+    "headline": "Toyota's Baby Land Cruiser Gets A Lot More Torque",
+    "url": "https://www.motor1.com/news/817799/toyota-land-cruiser-fj-diesel/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
