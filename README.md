@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-04
+### 📅 Latest snapshot — 2026-12-05
 
-> *"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all."* — **Miguel de Cervantes**
+> *"From morning till night, we should never rely on a single thing."* — **Huang Po**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,950 | -14.37% |
-| Ethereum | $1,404.91 | -13.81% |
-| Solana | $56.44 | -19.03% |
+| Bitcoin | $42,381 | -18.61% |
+| Ethereum | $1,329.18 | -15.97% |
+| Solana | $55.22 | -16.56% |
 
-**🚗 Car news:** [Toyota's Baby Land Cruiser Gets A Lot More Torque](https://www.motor1.com/news/817799/toyota-land-cruiser-fj-diesel/)
+**🚗 Car news:** [Dodge Is Back In NASCAR After 15 Years. Meet The New Charger SRT Race Car](https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/)
 
-**📜 On this day, 771:** Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom. — [Austrasia](https://en.wikipedia.org/wiki/Austrasia)
+**📜 On this day, -63:** Cicero gives the fourth and final of the Catiline Orations. — [Cicero](https://en.wikipedia.org/wiki/Cicero)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 

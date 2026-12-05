@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T22:58:52.887311+00:00",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T12:49:27.946917+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45950,
-      "usd_24h_change": -14.37,
-      "usd_market_cap": 923123822016.7705,
+      "usd": 42381,
+      "usd_24h_change": -18.61,
+      "usd_market_cap": 852712053856.3074,
       "spark": [
-        80442.71,
         76005.51,
         75775.28,
         75776.38,
@@ -37,15 +36,15 @@
         59632.82,
         58890.49,
         52885.58,
-        45884.79
+        45365.09,
+        42329.99
       ]
     },
     "ethereum": {
-      "usd": 1404.91,
-      "usd_24h_change": -13.81,
-      "usd_market_cap": 171628399599.72644,
+      "usd": 1329.18,
+      "usd_24h_change": -15.97,
+      "usd_market_cap": 162528690405.391,
       "spark": [
-        2423.08,
         2235.77,
         2236.28,
         2237.05,
@@ -75,15 +74,15 @@
         1661.87,
         1645.41,
         1614.5,
-        1404.98
+        1412.19,
+        1324.64
       ]
     },
     "solana": {
-      "usd": 56.44,
-      "usd_24h_change": -19.03,
-      "usd_market_cap": 33461393699.671967,
+      "usd": 55.22,
+      "usd_24h_change": -16.56,
+      "usd_market_cap": 32747271312.764755,
       "spark": [
-        95.51,
         89.23,
         90.06,
         89.7,
@@ -113,27 +112,28 @@
         72.41,
         70.46,
         68.79,
-        56.5
+        57.54,
+        55.22
       ]
     }
   },
   "quote": {
-    "text": "He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all.",
-    "author": "Miguel de Cervantes"
+    "text": "From morning till night, we should never rely on a single thing.",
+    "author": "Huang Po"
   },
   "nasa": {
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Toyota's Baby Land Cruiser Gets A Lot More Torque",
-    "url": "https://www.motor1.com/news/817799/toyota-land-cruiser-fj-diesel/",
+    "headline": "Dodge Is Back In NASCAR After 15 Years. Meet The New Charger SRT Race Car",
+    "url": "https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 771,
-    "text": "Austrasian king Carloman I dies, leaving his brother Charlemagne as sole king of the Frankish Kingdom.",
-    "title": "Austrasia",
-    "url": "https://en.wikipedia.org/wiki/Austrasia"
+    "year": -63,
+    "text": "Cicero gives the fourth and final of the Catiline Orations.",
+    "title": "Cicero",
+    "url": "https://en.wikipedia.org/wiki/Cicero"
   },
   "github": {
     "login": "Deadsunx",
