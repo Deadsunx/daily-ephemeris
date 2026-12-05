@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $42,381 | -18.61% |
-| Ethereum | $1,329.18 | -15.97% |
-| Solana | $55.22 | -16.56% |
+| Bitcoin | $43,533 | -9.44% |
+| Ethereum | $1,336.99 | -10.92% |
+| Solana | $56.78 | -6.54% |
 
-**🚗 Car news:** [Dodge Is Back In NASCAR After 15 Years. Meet The New Charger SRT Race Car](https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/)
+**🚗 Car news:** [This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath](https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/)
 
 **📜 On this day, -63:** Cicero gives the fourth and final of the Catiline Orations. — [Cicero](https://en.wikipedia.org/wiki/Cicero)
 

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "fetched_at": "2026-12-05T12:49:27.946917+00:00",
+  "fetched_at": "2026-12-05T22:35:44.121908+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 42381,
-      "usd_24h_change": -18.61,
-      "usd_market_cap": 852712053856.3074,
+      "usd": 43533,
+      "usd_24h_change": -9.44,
+      "usd_market_cap": 877213272603.5984,
       "spark": [
         76005.51,
         75775.28,
@@ -37,13 +37,13 @@
         58890.49,
         52885.58,
         45365.09,
-        42329.99
+        43529.95
       ]
     },
     "ethereum": {
-      "usd": 1329.18,
-      "usd_24h_change": -15.97,
-      "usd_market_cap": 162528690405.391,
+      "usd": 1336.99,
+      "usd_24h_change": -10.92,
+      "usd_market_cap": 163660554832.54483,
       "spark": [
         2235.77,
         2236.28,
@@ -75,13 +75,13 @@
         1645.41,
         1614.5,
         1412.19,
-        1324.64
+        1336.71
       ]
     },
     "solana": {
-      "usd": 55.22,
-      "usd_24h_change": -16.56,
-      "usd_market_cap": 32747271312.764755,
+      "usd": 56.78,
+      "usd_24h_change": -6.54,
+      "usd_market_cap": 33702390635.48038,
       "spark": [
         89.23,
         90.06,
@@ -113,7 +113,7 @@
         70.46,
         68.79,
         57.54,
-        55.22
+        56.8
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Dodge Is Back In NASCAR After 15 Years. Meet The New Charger SRT Race Car",
-    "url": "https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/",
+    "headline": "This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath",
+    "url": "https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
