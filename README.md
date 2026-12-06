@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,042 | +10.8% |
-| Ethereum | $1,447.84 | +8.78% |
-| Solana | $61.81 | +11.65% |
+| Bitcoin | $45,799 | +5.52% |
+| Ethereum | $1,429.27 | +7.22% |
+| Solana | $61.12 | +8.01% |
 
-**🚗 Car news:** [This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath](https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/)
+**🚗 Car news:** [Your Motor Oil Might Be Different Now. This Test Reveals Exactly What's Changed](https://www.motor1.com/news/817875/pennzoil-oil-formula-change-test/)
 
 **📜 On this day, 1060:** Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election. — [Pope Nicholas II](https://en.wikipedia.org/wiki/Pope_Nicholas_II)
 

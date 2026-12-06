@@ -1,11 +1,11 @@
 {
   "date": "2026-12-06",
-  "fetched_at": "2026-12-06T12:47:35.146414+00:00",
+  "fetched_at": "2026-12-06T22:37:35.890141+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47042,
-      "usd_24h_change": 10.8,
-      "usd_market_cap": 947912315163.2622,
+      "usd": 45799,
+      "usd_24h_change": 5.52,
+      "usd_market_cap": 922884050607.7421,
       "spark": [
         75775.28,
         75776.38,
@@ -37,13 +37,13 @@
         52885.58,
         45365.09,
         43042.39,
-        46962.87
+        45752.55
       ]
     },
     "ethereum": {
-      "usd": 1447.84,
-      "usd_24h_change": 8.78,
-      "usd_market_cap": 177194769407.03287,
+      "usd": 1429.27,
+      "usd_24h_change": 7.22,
+      "usd_market_cap": 174828402499.0934,
       "spark": [
         2236.28,
         2237.05,
@@ -75,13 +75,13 @@
         1614.5,
         1412.19,
         1328.51,
-        1446.93
+        1427.82
       ]
     },
     "solana": {
-      "usd": 61.81,
-      "usd_24h_change": 11.65,
-      "usd_market_cap": 36735447561.68949,
+      "usd": 61.12,
+      "usd_24h_change": 8.01,
+      "usd_market_cap": 36298306644.73918,
       "spark": [
         90.06,
         89.7,
@@ -113,7 +113,7 @@
         68.79,
         57.54,
         56.57,
-        61.69
+        61.07
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Sun Tzu"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath",
-    "url": "https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/",
+    "headline": "Your Motor Oil Might Be Different Now. This Test Reveals Exactly What's Changed",
+    "url": "https://www.motor1.com/news/817875/pennzoil-oil-formula-change-test/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
