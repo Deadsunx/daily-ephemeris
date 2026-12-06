@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-05",
-  "fetched_at": "2026-12-05T22:35:44.121908+00:00",
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T12:47:35.146414+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 43533,
-      "usd_24h_change": -9.44,
-      "usd_market_cap": 877213272603.5984,
+      "usd": 47042,
+      "usd_24h_change": 10.8,
+      "usd_market_cap": 947912315163.2622,
       "spark": [
-        76005.51,
         75775.28,
         75776.38,
         74740.42,
@@ -37,15 +36,15 @@
         58890.49,
         52885.58,
         45365.09,
-        43529.95
+        43042.39,
+        46962.87
       ]
     },
     "ethereum": {
-      "usd": 1336.99,
-      "usd_24h_change": -10.92,
-      "usd_market_cap": 163660554832.54483,
+      "usd": 1447.84,
+      "usd_24h_change": 8.78,
+      "usd_market_cap": 177194769407.03287,
       "spark": [
-        2235.77,
         2236.28,
         2237.05,
         2124.38,
@@ -75,15 +74,15 @@
         1645.41,
         1614.5,
         1412.19,
-        1336.71
+        1328.51,
+        1446.93
       ]
     },
     "solana": {
-      "usd": 56.78,
-      "usd_24h_change": -6.54,
-      "usd_market_cap": 33702390635.48038,
+      "usd": 61.81,
+      "usd_24h_change": 11.65,
+      "usd_market_cap": 36735447561.68949,
       "spark": [
-        89.23,
         90.06,
         89.7,
         86.41,
@@ -113,16 +112,17 @@
         70.46,
         68.79,
         57.54,
-        56.8
+        56.57,
+        61.69
       ]
     }
   },
   "quote": {
-    "text": "From morning till night, we should never rely on a single thing.",
-    "author": "Huang Po"
+    "text": "A leader leads by example, not by force.",
+    "author": "Sun Tzu"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
     "headline": "This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath",
@@ -130,10 +130,10 @@
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": -63,
-    "text": "Cicero gives the fourth and final of the Catiline Orations.",
-    "title": "Cicero",
-    "url": "https://en.wikipedia.org/wiki/Cicero"
+    "year": 1060,
+    "text": "Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election.",
+    "title": "Pope Nicholas II",
+    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_II"
   },
   "github": {
     "login": "Deadsunx",

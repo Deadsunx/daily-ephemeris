@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-05
+### 📅 Latest snapshot — 2026-12-06
 
-> *"From morning till night, we should never rely on a single thing."* — **Huang Po**
+> *"A leader leads by example, not by force."* — **Sun Tzu**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $43,533 | -9.44% |
-| Ethereum | $1,336.99 | -10.92% |
-| Solana | $56.78 | -6.54% |
+| Bitcoin | $47,042 | +10.8% |
+| Ethereum | $1,447.84 | +8.78% |
+| Solana | $61.81 | +11.65% |
 
 **🚗 Car news:** [This Porsche 911 GT3 RS Looks Legit. It's Actually Something Much Different Underneath](https://www.motor1.com/news/817753/porsche-boxster-with-3d-printed-gt3rs-body/)
 
-**📜 On this day, -63:** Cicero gives the fourth and final of the Catiline Orations. — [Cicero](https://en.wikipedia.org/wiki/Cicero)
+**📜 On this day, 1060:** Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election. — [Pope Nicholas II](https://en.wikipedia.org/wiki/Pope_Nicholas_II)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
