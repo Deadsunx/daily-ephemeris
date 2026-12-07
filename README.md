@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-06
+### 📅 Latest snapshot — 2026-12-07
 
-> *"A leader leads by example, not by force."* — **Sun Tzu**
+> *"The salvation of the world lies in the human heart."* — **Vaclav Havel**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,799 | +5.52% |
-| Ethereum | $1,429.27 | +7.22% |
-| Solana | $61.12 | +8.01% |
+| Bitcoin | $46,418 | +0.92% |
+| Ethereum | $1,451.1 | +1.51% |
+| Solana | $60.79 | +0.11% |
 
-**🚗 Car news:** [Your Motor Oil Might Be Different Now. This Test Reveals Exactly What's Changed](https://www.motor1.com/news/817875/pennzoil-oil-formula-change-test/)
+**🚗 Car news:** ['We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only](https://www.motor1.com/news/817981/toyota-keeps-gas-engines-alive/)
 
-**📜 On this day, 1060:** Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election. — [Pope Nicholas II](https://en.wikipedia.org/wiki/Pope_Nicholas_II)
+**📜 On this day, -43:** Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius. — [Cicero](https://en.wikipedia.org/wiki/Cicero)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 

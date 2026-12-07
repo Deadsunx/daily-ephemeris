@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-06",
-  "fetched_at": "2026-12-06T22:37:35.890141+00:00",
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T14:31:20.404753+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45799,
-      "usd_24h_change": 5.52,
-      "usd_market_cap": 922884050607.7421,
+      "usd": 46418,
+      "usd_24h_change": 0.92,
+      "usd_market_cap": 933917381071.782,
       "spark": [
-        75775.28,
         75776.38,
         74740.42,
         75266.77,
@@ -37,15 +36,15 @@
         52885.58,
         45365.09,
         43042.39,
-        45752.55
+        46403.46,
+        46432.85
       ]
     },
     "ethereum": {
-      "usd": 1429.27,
-      "usd_24h_change": 7.22,
-      "usd_market_cap": 174828402499.0934,
+      "usd": 1451.1,
+      "usd_24h_change": 1.51,
+      "usd_market_cap": 177443802615.48215,
       "spark": [
-        2236.28,
         2237.05,
         2124.38,
         2132.14,
@@ -75,15 +74,15 @@
         1614.5,
         1412.19,
         1328.51,
-        1427.82
+        1431.28,
+        1451.1
       ]
     },
     "solana": {
-      "usd": 61.12,
-      "usd_24h_change": 8.01,
-      "usd_market_cap": 36298306644.73918,
+      "usd": 60.79,
+      "usd_24h_change": 0.11,
+      "usd_market_cap": 36087771711.95861,
       "spark": [
-        90.06,
         89.7,
         86.41,
         86.6,
@@ -113,27 +112,28 @@
         68.79,
         57.54,
         56.57,
-        61.07
+        61.15,
+        60.78
       ]
     }
   },
   "quote": {
-    "text": "A leader leads by example, not by force.",
-    "author": "Sun Tzu"
+    "text": "The salvation of the world lies in the human heart.",
+    "author": "Vaclav Havel"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Your Motor Oil Might Be Different Now. This Test Reveals Exactly What's Changed",
-    "url": "https://www.motor1.com/news/817875/pennzoil-oil-formula-change-test/",
+    "headline": "'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only",
+    "url": "https://www.motor1.com/news/817981/toyota-keeps-gas-engines-alive/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 1060,
-    "text": "Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election.",
-    "title": "Pope Nicholas II",
-    "url": "https://en.wikipedia.org/wiki/Pope_Nicholas_II"
+    "year": -43,
+    "text": "Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius.",
+    "title": "Cicero",
+    "url": "https://en.wikipedia.org/wiki/Cicero"
   },
   "github": {
     "login": "Deadsunx",
