@@ -1,11 +1,11 @@
 {
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T04:47:46.674494+00:00",
+  "fetched_at": "2026-12-08T15:04:36.845048+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47140,
-      "usd_24h_change": -0.71,
-      "usd_market_cap": 948784593652.9824,
+      "usd": 46710,
+      "usd_24h_change": -0.91,
+      "usd_market_cap": 941057346876.6743,
       "spark": [
         74740.42,
         75266.77,
@@ -37,13 +37,13 @@
         43042.39,
         46403.46,
         47418.04,
-        47140.43
+        46663.25
       ]
     },
     "ethereum": {
-      "usd": 1441.53,
-      "usd_24h_change": -2.5,
-      "usd_market_cap": 176303989151.1939,
+      "usd": 1416.76,
+      "usd_24h_change": -3.02,
+      "usd_market_cap": 173496862903.5467,
       "spark": [
         2124.38,
         2132.14,
@@ -75,13 +75,13 @@
         1328.51,
         1431.28,
         1443.47,
-        1441.57
+        1415.61
       ]
     },
     "solana": {
-      "usd": 59.55,
-      "usd_24h_change": -3.28,
-      "usd_market_cap": 35369346889.85545,
+      "usd": 58.97,
+      "usd_24h_change": -4.0,
+      "usd_market_cap": 35039172100.83219,
       "spark": [
         86.41,
         86.6,
@@ -113,19 +113,20 @@
         56.57,
         61.15,
         59.16,
-        59.53
+        58.91
       ]
     }
   },
   "quote": {
-    "error": "<urlopen error timed out>"
+    "text": "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.",
+    "author": "Earl Nightingale"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'",
-    "url": "https://www.motor1.com/news/818011/maserati-concept-teaser/",
+    "headline": "Lexus' Next Four Models Will Be Hybrid And EV Only",
+    "url": "https://www.motor1.com/news/818077/four-lexus-models-going-hybrid/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
@@ -135,6 +136,13 @@
     "url": "https://en.wikipedia.org/wiki/Later_Yan"
   },
   "github": {
-    "error": "HTTP Error 403: rate limit exceeded"
+    "login": "Deadsunx",
+    "name": "Oumar Tirera",
+    "public_repos": 11,
+    "followers": 7,
+    "following": 12,
+    "created_at": "2022-05-12T17:33:47Z",
+    "html_url": "https://github.com/Deadsunx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
   }
 }

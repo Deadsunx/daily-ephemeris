@@ -1459,8 +1459,10 @@
     "date": "2026-12-08",
     "captured": [
       "crypto",
+      "quote",
       "car_news",
-      "onthisday"
+      "onthisday",
+      "github"
     ]
   }
 ]

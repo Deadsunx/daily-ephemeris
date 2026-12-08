@@ -2038,9 +2038,12 @@
   },
   {
     "date": "2026-12-08",
-    "quote": null,
+    "quote": {
+      "text": "Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service.",
+      "author": "Earl Nightingale"
+    },
     "nasa": null,
-    "car": "Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'",
+    "car": "Lexus' Next Four Models Will Be Hybrid And EV Only",
     "onthisday": {
       "year": 395,
       "title": "Later Yan"
