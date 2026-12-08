@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-07T14:31:20.404753+00:00",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T04:47:46.674494+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46418,
-      "usd_24h_change": 0.92,
-      "usd_market_cap": 933917381071.782,
+      "usd": 47140,
+      "usd_24h_change": -0.71,
+      "usd_market_cap": 948784593652.9824,
       "spark": [
-        75776.38,
         74740.42,
         75266.77,
         73721.18,
@@ -37,15 +36,15 @@
         45365.09,
         43042.39,
         46403.46,
-        46432.85
+        47418.04,
+        47140.43
       ]
     },
     "ethereum": {
-      "usd": 1451.1,
-      "usd_24h_change": 1.51,
-      "usd_market_cap": 177443802615.48215,
+      "usd": 1441.53,
+      "usd_24h_change": -2.5,
+      "usd_market_cap": 176303989151.1939,
       "spark": [
-        2237.05,
         2124.38,
         2132.14,
         2050.34,
@@ -75,15 +74,15 @@
         1412.19,
         1328.51,
         1431.28,
-        1451.1
+        1443.47,
+        1441.57
       ]
     },
     "solana": {
-      "usd": 60.79,
-      "usd_24h_change": 0.11,
-      "usd_market_cap": 36087771711.95861,
+      "usd": 59.55,
+      "usd_24h_change": -3.28,
+      "usd_market_cap": 35369346889.85545,
       "spark": [
-        89.7,
         86.41,
         86.6,
         83.27,
@@ -113,36 +112,29 @@
         57.54,
         56.57,
         61.15,
-        60.78
+        59.16,
+        59.53
       ]
     }
   },
   "quote": {
-    "text": "The salvation of the world lies in the human heart.",
-    "author": "Vaclav Havel"
+    "error": "<urlopen error timed out>"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "'We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only",
-    "url": "https://www.motor1.com/news/817981/toyota-keeps-gas-engines-alive/",
+    "headline": "Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'",
+    "url": "https://www.motor1.com/news/818011/maserati-concept-teaser/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": -43,
-    "text": "Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius.",
-    "title": "Cicero",
-    "url": "https://en.wikipedia.org/wiki/Cicero"
+    "year": 395,
+    "text": "Later Yan is defeated by its former vassal Northern Wei at the Battle of Canhe Slope.",
+    "title": "Later Yan",
+    "url": "https://en.wikipedia.org/wiki/Later_Yan"
   },
   "github": {
-    "login": "Deadsunx",
-    "name": "Oumar Tirera",
-    "public_repos": 11,
-    "followers": 7,
-    "following": 12,
-    "created_at": "2022-05-12T17:33:47Z",
-    "html_url": "https://github.com/Deadsunx",
-    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
+    "error": "HTTP Error 403: rate limit exceeded"
   }
 }

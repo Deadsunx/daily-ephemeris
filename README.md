@@ -35,22 +35,18 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-07
-
-> *"The salvation of the world lies in the human heart."* — **Vaclav Havel**
+### 📅 Latest snapshot — 2026-12-08
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $46,418 | +0.92% |
-| Ethereum | $1,451.1 | +1.51% |
-| Solana | $60.79 | +0.11% |
+| Bitcoin | $47,140 | -0.71% |
+| Ethereum | $1,441.53 | -2.5% |
+| Solana | $59.55 | -3.28% |
 
-**🚗 Car news:** ['We Wanted To Keep It Affordable:' The Next Corolla Won't Go Hybrid-Only](https://www.motor1.com/news/817981/toyota-keeps-gas-engines-alive/)
+**🚗 Car news:** [Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'](https://www.motor1.com/news/818011/maserati-concept-teaser/)
 
-**📜 On this day, -43:** Marcus Tullius Cicero is assassinated in Formia on orders of Marcus Antonius. — [Cicero](https://en.wikipedia.org/wiki/Cicero)
-
-**🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
+**📜 On this day, 395:** Later Yan is defeated by its former vassal Northern Wei at the Battle of Canhe Slope. — [Later Yan](https://en.wikipedia.org/wiki/Later_Yan)
 
 <!-- LATEST:END -->
