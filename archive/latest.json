@@ -1,11 +1,11 @@
 {
   "date": "2026-12-09",
-  "fetched_at": "2026-12-09T01:38:55.880546+00:00",
+  "fetched_at": "2026-12-09T17:32:14.846821+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47406,
-      "usd_24h_change": 1.25,
-      "usd_market_cap": 953986992862.1282,
+      "usd": 50662,
+      "usd_24h_change": 8.29,
+      "usd_market_cap": 1019479477598.8915,
       "spark": [
         75266.77,
         73721.18,
@@ -37,13 +37,13 @@
         46403.46,
         47418.04,
         47300.28,
-        47409.94
+        50669.7
       ]
     },
     "ethereum": {
-      "usd": 1426.89,
-      "usd_24h_change": -0.53,
-      "usd_market_cap": 174486274376.32602,
+      "usd": 1500.13,
+      "usd_24h_change": 5.7,
+      "usd_market_cap": 183395947074.56058,
       "spark": [
         2132.14,
         2050.34,
@@ -75,13 +75,13 @@
         1431.28,
         1443.47,
         1428.58,
-        1426.91
+        1500.13
       ]
     },
     "solana": {
-      "usd": 59.79,
-      "usd_24h_change": 1.01,
-      "usd_market_cap": 35511988687.42173,
+      "usd": 61.75,
+      "usd_24h_change": 3.83,
+      "usd_market_cap": 36668341589.44954,
       "spark": [
         86.6,
         83.27,
@@ -113,19 +113,20 @@
         61.15,
         59.16,
         59.69,
-        59.79
+        61.74
       ]
     }
   },
   "quote": {
-    "error": "<urlopen error timed out>"
+    "text": "Stop wasting time defending your problems and work on addressing them instead.",
+    "author": "Celestine Chua"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts",
-    "url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/",
+    "headline": "Maserati Drops New Teaser Video Of Its Mystery Sports Car (Update)",
+    "url": "https://www.motor1.com/news/818011/maserati-concept-teaser/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

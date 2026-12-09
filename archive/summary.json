@@ -2051,9 +2051,12 @@
   },
   {
     "date": "2026-12-09",
-    "quote": null,
+    "quote": {
+      "text": "Stop wasting time defending your problems and work on addressing them instead.",
+      "author": "Celestine Chua"
+    },
     "nasa": null,
-    "car": "Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts",
+    "car": "Maserati Drops New Teaser Video Of Its Mystery Sports Car (Update)",
     "onthisday": {
       "year": 536,
       "title": "Gothic War (535\u2013554)"
