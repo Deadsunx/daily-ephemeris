@@ -35,21 +35,19 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-08
-
-> *"Success is not the result of making money; making money is the result of success - and success is in direct proportion to our service."* — **Earl Nightingale**
+### 📅 Latest snapshot — 2026-12-09
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $46,710 | -0.91% |
-| Ethereum | $1,416.76 | -3.02% |
-| Solana | $58.97 | -4.0% |
+| Bitcoin | $47,406 | +1.25% |
+| Ethereum | $1,426.89 | -0.53% |
+| Solana | $59.79 | +1.01% |
 
-**🚗 Car news:** [Lexus' Next Four Models Will Be Hybrid And EV Only](https://www.motor1.com/news/818077/four-lexus-models-going-hybrid/)
+**🚗 Car news:** [Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts](https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/)
 
-**📜 On this day, 395:** Later Yan is defeated by its former vassal Northern Wei at the Battle of Canhe Slope. — [Later Yan](https://en.wikipedia.org/wiki/Later_Yan)
+**📜 On this day, 536:** Gothic War: The Byzantine general Belisarius enters Rome unopposed; the Gothic garrison flees the capital. — [Gothic War (535–554)](https://en.wikipedia.org/wiki/Gothic_War_(535%E2%80%93554))
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
