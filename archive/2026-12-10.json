@@ -1,11 +1,11 @@
 {
   "date": "2026-12-10",
-  "fetched_at": "2026-12-10T06:04:43.548938+00:00",
+  "fetched_at": "2026-12-10T19:06:12.857104+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48801,
-      "usd_24h_change": 2.75,
-      "usd_market_cap": 982111320721.8699,
+      "usd": 47375,
+      "usd_24h_change": -5.55,
+      "usd_market_cap": 953337536444.696,
       "spark": [
         73721.18,
         73974.39,
@@ -37,13 +37,13 @@
         47418.04,
         47300.28,
         50425.16,
-        48805.22
+        47383.32
       ]
     },
     "ethereum": {
-      "usd": 1483.19,
-      "usd_24h_change": 4.57,
-      "usd_market_cap": 181390335107.75455,
+      "usd": 1462.34,
+      "usd_24h_change": -1.98,
+      "usd_market_cap": 178856543690.75177,
       "spark": [
         2050.34,
         2055.37,
@@ -75,13 +75,13 @@
         1443.47,
         1428.58,
         1510.0,
-        1483.27
+        1462.67
       ]
     },
     "solana": {
-      "usd": 60.99,
-      "usd_24h_change": 2.45,
-      "usd_market_cap": 36216610578.38938,
+      "usd": 59.0,
+      "usd_24h_change": -4.28,
+      "usd_market_cap": 35043360862.866646,
       "spark": [
         83.27,
         83.24,
@@ -113,7 +113,7 @@
         59.16,
         59.69,
         62.36,
-        60.99
+        59.01
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Mercedes Put Every Black Series Together To Tease The Next One",
-    "url": "https://www.motor1.com/news/818192/mercedes-amg-black-series-teaser/",
+    "headline": "Mansory Got Its Hands On The Lamborghini Temerario. It's A Lot",
+    "url": "https://www.motor1.com/news/818244/mansory-lamborghini-temerario-tuning/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
@@ -136,6 +136,13 @@
     "url": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro"
   },
   "github": {
-    "error": "HTTP Error 403: rate limit exceeded"
+    "login": "Deadsunx",
+    "name": "Oumar Tirera",
+    "public_repos": 11,
+    "followers": 7,
+    "following": 12,
+    "created_at": "2022-05-12T17:33:47Z",
+    "html_url": "https://github.com/Deadsunx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
   }
 }
