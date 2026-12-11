@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-10",
-  "fetched_at": "2026-12-10T19:06:12.857104+00:00",
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T07:55:04.474557+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47375,
-      "usd_24h_change": -5.55,
-      "usd_market_cap": 953337536444.696,
+      "usd": 46250,
+      "usd_24h_change": -4.68,
+      "usd_market_cap": 930159314122.2769,
       "spark": [
-        73721.18,
         73974.39,
         71371.98,
         68313.71,
@@ -37,15 +36,15 @@
         47418.04,
         47300.28,
         50425.16,
-        47383.32
+        46899.54,
+        46262.4
       ]
     },
     "ethereum": {
-      "usd": 1462.34,
-      "usd_24h_change": -1.98,
-      "usd_market_cap": 178856543690.75177,
+      "usd": 1431.96,
+      "usd_24h_change": -3.46,
+      "usd_market_cap": 174861688799.68634,
       "spark": [
-        2050.34,
         2055.37,
         2017.35,
         1932.28,
@@ -75,15 +74,15 @@
         1443.47,
         1428.58,
         1510.0,
-        1462.67
+        1448.65,
+        1431.43
       ]
     },
     "solana": {
-      "usd": 59.0,
-      "usd_24h_change": -4.28,
-      "usd_market_cap": 35043360862.866646,
+      "usd": 56.7,
+      "usd_24h_change": -6.58,
+      "usd_market_cap": 33689474872.39177,
       "spark": [
-        83.27,
         83.24,
         81.64,
         78.26,
@@ -113,27 +112,28 @@
         59.16,
         59.69,
         62.36,
-        59.01
+        57.95,
+        56.71
       ]
     }
   },
   "quote": {
-    "text": "It's much better to do good in a way that no one knows anything about it.",
-    "author": "Leo Tolstoy"
+    "text": "Nothing is really work unless you would rather be doing something else.",
+    "author": "James Matthew Barrie"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Mansory Got Its Hands On The Lamborghini Temerario. It's A Lot",
-    "url": "https://www.motor1.com/news/818244/mansory-lamborghini-temerario-tuning/",
+    "headline": "Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban",
+    "url": "https://www.motor1.com/news/818439/byd-ti-7-britain-eu/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 1123,
-    "text": "Bishop Raymond of Barbastro consecrates the church of Sant Climent de Taull. The paintings of the apse of the church are considered a masterpiece of European Romanesque.",
-    "title": "Raymond of Barbastro",
-    "url": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro"
+    "year": 220,
+    "text": "Emperor Xian of Han is forced to abdicate the throne by Cao Cao's son Cao Pi, ending the Han dynasty.",
+    "title": "Emperor Xian of Han",
+    "url": "https://en.wikipedia.org/wiki/Emperor_Xian_of_Han"
   },
   "github": {
     "login": "Deadsunx",
