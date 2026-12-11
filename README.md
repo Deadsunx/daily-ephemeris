@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $46,250 | -4.68% |
-| Ethereum | $1,431.96 | -3.46% |
-| Solana | $56.7 | -6.58% |
+| Bitcoin | $46,478 | -2.24% |
+| Ethereum | $1,437.13 | -2.42% |
+| Solana | $56.04 | -5.52% |
 
-**🚗 Car news:** [Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban](https://www.motor1.com/news/818439/byd-ti-7-britain-eu/)
+**🚗 Car news:** [Sung Kang Is The Island Big Boss In Forza Horizon 6's New Okinawa Expansion](https://www.motor1.com/news/818573/sung-kang-forza-horizon-6/)
 
 **📜 On this day, 220:** Emperor Xian of Han is forced to abdicate the throne by Cao Cao's son Cao Pi, ending the Han dynasty. — [Emperor Xian of Han](https://en.wikipedia.org/wiki/Emperor_Xian_of_Han)
 

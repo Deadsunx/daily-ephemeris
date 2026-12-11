@@ -1,11 +1,11 @@
 {
   "date": "2026-12-11",
-  "fetched_at": "2026-12-11T07:55:04.474557+00:00",
+  "fetched_at": "2026-12-11T20:20:32.349991+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46250,
-      "usd_24h_change": -4.68,
-      "usd_market_cap": 930159314122.2769,
+      "usd": 46478,
+      "usd_24h_change": -2.24,
+      "usd_market_cap": 935337019042.8438,
       "spark": [
         73974.39,
         71371.98,
@@ -37,13 +37,13 @@
         47300.28,
         50425.16,
         46899.54,
-        46262.4
+        46478.1
       ]
     },
     "ethereum": {
-      "usd": 1431.96,
-      "usd_24h_change": -3.46,
-      "usd_market_cap": 174861688799.68634,
+      "usd": 1437.13,
+      "usd_24h_change": -2.42,
+      "usd_market_cap": 175699415154.11392,
       "spark": [
         2055.37,
         2017.35,
@@ -75,13 +75,13 @@
         1428.58,
         1510.0,
         1448.65,
-        1431.43
+        1437.13
       ]
     },
     "solana": {
-      "usd": 56.7,
-      "usd_24h_change": -6.58,
-      "usd_market_cap": 33689474872.39177,
+      "usd": 56.04,
+      "usd_24h_change": -5.52,
+      "usd_market_cap": 33284140155.630527,
       "spark": [
         83.24,
         81.64,
@@ -113,7 +113,7 @@
         59.69,
         62.36,
         57.95,
-        56.71
+        56.04
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Controversial BYD Ti 7 Launches In JLR Home Market Despite EU Sales Ban",
-    "url": "https://www.motor1.com/news/818439/byd-ti-7-britain-eu/",
+    "headline": "Sung Kang Is The Island Big Boss In Forza Horizon 6's New Okinawa Expansion",
+    "url": "https://www.motor1.com/news/818573/sung-kang-forza-horizon-6/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
