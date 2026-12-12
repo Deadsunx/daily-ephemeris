@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "fetched_at": "2026-12-12T08:01:14.595751+00:00",
+  "fetched_at": "2026-12-12T19:10:07.929265+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47465,
-      "usd_24h_change": 2.6,
-      "usd_market_cap": 955228928197.9845,
+      "usd": 47687,
+      "usd_24h_change": 1.79,
+      "usd_market_cap": 959675523387.589,
       "spark": [
         71371.98,
         68313.71,
@@ -37,13 +37,13 @@
         50425.16,
         46899.54,
         46947.14,
-        47465.81
+        47687.32
       ]
     },
     "ethereum": {
-      "usd": 1458.89,
-      "usd_24h_change": 1.81,
-      "usd_market_cap": 178417142411.84778,
+      "usd": 1458.65,
+      "usd_24h_change": 0.84,
+      "usd_market_cap": 178393212177.29584,
       "spark": [
         2017.35,
         1932.28,
@@ -75,13 +75,13 @@
         1510.0,
         1448.65,
         1449.09,
-        1458.8
+        1458.9
       ]
     },
     "solana": {
-      "usd": 57.83,
-      "usd_24h_change": 2.02,
-      "usd_market_cap": 34367318127.400185,
+      "usd": 57.45,
+      "usd_24h_change": 1.51,
+      "usd_market_cap": 34133386670.01163,
       "spark": [
         81.64,
         78.26,
@@ -113,7 +113,7 @@
         62.36,
         57.95,
         57.29,
-        57.84
+        57.45
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Andrew Carnegie"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Owners Are Happiest The Most With These 10 Cars: Study",
-    "url": "https://www.motor1.com/news/818607/cars-with-highest-owner-satisfaction/",
+    "headline": "Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict",
+    "url": "https://www.motor1.com/news/818528/dodge-charger-super-bee-six/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

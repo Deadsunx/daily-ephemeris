@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,465 | +2.6% |
-| Ethereum | $1,458.89 | +1.81% |
-| Solana | $57.83 | +2.02% |
+| Bitcoin | $47,687 | +1.79% |
+| Ethereum | $1,458.65 | +0.84% |
+| Solana | $57.45 | +1.51% |
 
-**🚗 Car news:** [Owners Are Happiest The Most With These 10 Cars: Study](https://www.motor1.com/news/818607/cars-with-highest-owner-satisfaction/)
+**🚗 Car news:** [Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict](https://www.motor1.com/news/818528/dodge-charger-super-bee-six/)
 
 **📜 On this day, 627:** Battle of Nineveh: A Byzantine army under Emperor Heraclius defeats Emperor Khosrau II's Persian forces, commanded by General Rhahzadh. — [Battle of Nineveh (627)](https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627))
 
