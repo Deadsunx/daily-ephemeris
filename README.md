@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-11
+### 📅 Latest snapshot — 2026-12-12
 
-> *"Nothing is really work unless you would rather be doing something else."* — **James Matthew Barrie**
+> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."* — **Andrew Carnegie**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $46,478 | -2.24% |
-| Ethereum | $1,437.13 | -2.42% |
-| Solana | $56.04 | -5.52% |
+| Bitcoin | $47,465 | +2.6% |
+| Ethereum | $1,458.89 | +1.81% |
+| Solana | $57.83 | +2.02% |
 
-**🚗 Car news:** [Sung Kang Is The Island Big Boss In Forza Horizon 6's New Okinawa Expansion](https://www.motor1.com/news/818573/sung-kang-forza-horizon-6/)
+**🚗 Car news:** [Owners Are Happiest The Most With These 10 Cars: Study](https://www.motor1.com/news/818607/cars-with-highest-owner-satisfaction/)
 
-**📜 On this day, 220:** Emperor Xian of Han is forced to abdicate the throne by Cao Cao's son Cao Pi, ending the Han dynasty. — [Emperor Xian of Han](https://en.wikipedia.org/wiki/Emperor_Xian_of_Han)
+**📜 On this day, 627:** Battle of Nineveh: A Byzantine army under Emperor Heraclius defeats Emperor Khosrau II's Persian forces, commanded by General Rhahzadh. — [Battle of Nineveh (627)](https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627))
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
