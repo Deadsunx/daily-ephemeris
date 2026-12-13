@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "fetched_at": "2026-12-13T06:13:29.770246+00:00",
+  "fetched_at": "2026-12-13T18:42:48.539235+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48449,
-      "usd_24h_change": 2.03,
-      "usd_market_cap": 975479029898.3553,
+      "usd": 48060,
+      "usd_24h_change": 0.81,
+      "usd_market_cap": 967232725049.0393,
       "spark": [
         68313.71,
         64120.24,
@@ -37,13 +37,13 @@
         46899.54,
         46947.14,
         47613.85,
-        48443.26
+        48062.71
       ]
     },
     "ethereum": {
-      "usd": 1488.26,
-      "usd_24h_change": 2.03,
-      "usd_market_cap": 182114264350.1682,
+      "usd": 1478.56,
+      "usd_24h_change": 1.37,
+      "usd_market_cap": 180773879178.6098,
       "spark": [
         1932.28,
         1768.45,
@@ -75,13 +75,13 @@
         1448.65,
         1449.09,
         1458.02,
-        1487.93
+        1478.67
       ]
     },
     "solana": {
-      "usd": 58.09,
-      "usd_24h_change": 0.38,
-      "usd_market_cap": 34540511653.22127,
+      "usd": 57.83,
+      "usd_24h_change": 0.69,
+      "usd_market_cap": 34371901308.497925,
       "spark": [
         78.26,
         70.24,
@@ -113,7 +113,7 @@
         57.95,
         57.29,
         57.09,
-        58.07
+        57.84
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict",
-    "url": "https://www.motor1.com/news/818528/dodge-charger-super-bee-six/",
+    "headline": "He Bought A $9,400 'Non-Repairable' Camaro. It Was Hiding A Big Surprise",
+    "url": "https://www.motor1.com/news/818577/chevrolet-camaro-salvage-engine-surprise/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,449 | +2.03% |
-| Ethereum | $1,488.26 | +2.03% |
-| Solana | $58.09 | +0.38% |
+| Bitcoin | $48,060 | +0.81% |
+| Ethereum | $1,478.56 | +1.37% |
+| Solana | $57.83 | +0.69% |
 
-**🚗 Car news:** [Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict](https://www.motor1.com/news/818528/dodge-charger-super-bee-six/)
+**🚗 Car news:** [He Bought A $9,400 'Non-Repairable' Camaro. It Was Hiding A Big Surprise](https://www.motor1.com/news/818577/chevrolet-camaro-salvage-engine-surprise/)
 
 **📜 On this day, 1076:** The city of Salerno surrenders to Robert Guiscard. Duke Gisulf continues his resistance in the citadel until May of the following year. — [Salerno](https://en.wikipedia.org/wiki/Salerno)
 
