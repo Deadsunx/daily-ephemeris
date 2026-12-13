@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-12
+### 📅 Latest snapshot — 2026-12-13
 
-> *"If you want to be happy, set a goal that commands your thoughts, liberates your energy, and inspires your hopes."* — **Andrew Carnegie**
+> *"To become what you are not, behave as you do not."* — **T.S. Eliot**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,687 | +1.79% |
-| Ethereum | $1,458.65 | +0.84% |
-| Solana | $57.45 | +1.51% |
+| Bitcoin | $48,449 | +2.03% |
+| Ethereum | $1,488.26 | +2.03% |
+| Solana | $58.09 | +0.38% |
 
 **🚗 Car news:** [Jay Leno Drives Dodge's New 600-HP Charger Super Bee. Here's His Verdict](https://www.motor1.com/news/818528/dodge-charger-super-bee-six/)
 
-**📜 On this day, 627:** Battle of Nineveh: A Byzantine army under Emperor Heraclius defeats Emperor Khosrau II's Persian forces, commanded by General Rhahzadh. — [Battle of Nineveh (627)](https://en.wikipedia.org/wiki/Battle_of_Nineveh_(627))
+**📜 On this day, 1076:** The city of Salerno surrenders to Robert Guiscard. Duke Gisulf continues his resistance in the citadel until May of the following year. — [Salerno](https://en.wikipedia.org/wiki/Salerno)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
