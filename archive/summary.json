@@ -2113,5 +2113,18 @@
       "year": 1076,
       "title": "Salerno"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "quote": {
+      "text": "A goal is a dream with a deadline.",
+      "author": "Napoleon Hill"
+    },
+    "nasa": null,
+    "car": "This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived",
+    "onthisday": {
+      "year": 557,
+      "title": "Constantinople"
+    }
   }
 ]

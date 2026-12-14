@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-13
+### 📅 Latest snapshot — 2026-12-14
 
-> *"To become what you are not, behave as you do not."* — **T.S. Eliot**
+> *"A goal is a dream with a deadline."* — **Napoleon Hill**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,060 | +0.81% |
-| Ethereum | $1,478.56 | +1.37% |
-| Solana | $57.83 | +0.69% |
+| Bitcoin | $47,506 | -1.91% |
+| Ethereum | $1,481.33 | -0.46% |
+| Solana | $58.08 | +0.05% |
 
-**🚗 Car news:** [He Bought A $9,400 'Non-Repairable' Camaro. It Was Hiding A Big Surprise](https://www.motor1.com/news/818577/chevrolet-camaro-salvage-engine-surprise/)
+**🚗 Car news:** [This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived](https://www.motor1.com/news/818571/dodge-challenger-hellcat-dune-jump/)
 
-**📜 On this day, 1076:** The city of Salerno surrenders to Robert Guiscard. Duke Gisulf continues his resistance in the citadel until May of the following year. — [Salerno](https://en.wikipedia.org/wiki/Salerno)
+**📜 On this day, 557:** Constantinople is severely damaged by an earthquake, which cracks the dome of Hagia Sophia. — [Constantinople](https://en.wikipedia.org/wiki/Constantinople)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 

@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-13",
-  "fetched_at": "2026-12-13T18:42:48.539235+00:00",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T06:04:08.469210+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48060,
-      "usd_24h_change": 0.81,
-      "usd_market_cap": 967232725049.0393,
+      "usd": 47506,
+      "usd_24h_change": -1.91,
+      "usd_market_cap": 956606283356.0886,
       "spark": [
-        68313.71,
         64120.24,
         65305.28,
         64840.87,
@@ -37,15 +36,15 @@
         46899.54,
         46947.14,
         47613.85,
-        48062.71
+        47577.08,
+        47512.16
       ]
     },
     "ethereum": {
-      "usd": 1478.56,
-      "usd_24h_change": 1.37,
-      "usd_market_cap": 180773879178.6098,
+      "usd": 1481.33,
+      "usd_24h_change": -0.46,
+      "usd_market_cap": 181199083367.79144,
       "spark": [
-        1932.28,
         1768.45,
         1834.53,
         1819.45,
@@ -75,15 +74,15 @@
         1448.65,
         1449.09,
         1458.02,
-        1478.67
+        1469.09,
+        1481.33
       ]
     },
     "solana": {
-      "usd": 57.83,
-      "usd_24h_change": 0.69,
-      "usd_market_cap": 34371901308.497925,
+      "usd": 58.08,
+      "usd_24h_change": 0.05,
+      "usd_market_cap": 34522140341.393394,
       "spark": [
-        78.26,
         70.24,
         72.71,
         71.52,
@@ -113,27 +112,28 @@
         57.95,
         57.29,
         57.09,
-        57.84
+        57.43,
+        58.11
       ]
     }
   },
   "quote": {
-    "text": "To become what you are not, behave as you do not.",
-    "author": "T.S. Eliot"
+    "text": "A goal is a dream with a deadline.",
+    "author": "Napoleon Hill"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "He Bought A $9,400 'Non-Repairable' Camaro. It Was Hiding A Big Surprise",
-    "url": "https://www.motor1.com/news/818577/chevrolet-camaro-salvage-engine-surprise/",
+    "headline": "This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived",
+    "url": "https://www.motor1.com/news/818571/dodge-challenger-hellcat-dune-jump/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 1076,
-    "text": "The city of Salerno surrenders to Robert Guiscard. Duke Gisulf continues his resistance in the citadel until May of the following year.",
-    "title": "Salerno",
-    "url": "https://en.wikipedia.org/wiki/Salerno"
+    "year": 557,
+    "text": "Constantinople is severely damaged by an earthquake, which cracks the dome of Hagia Sophia.",
+    "title": "Constantinople",
+    "url": "https://en.wikipedia.org/wiki/Constantinople"
   },
   "github": {
     "login": "Deadsunx",
