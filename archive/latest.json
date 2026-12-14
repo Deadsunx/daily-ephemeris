@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "fetched_at": "2026-12-14T06:04:08.469210+00:00",
+  "fetched_at": "2026-12-14T20:16:19.677703+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47506,
-      "usd_24h_change": -1.91,
-      "usd_market_cap": 956606283356.0886,
+      "usd": 46611,
+      "usd_24h_change": -2.67,
+      "usd_market_cap": 937840102047.5972,
       "spark": [
         64120.24,
         65305.28,
@@ -37,13 +37,13 @@
         46947.14,
         47613.85,
         47577.08,
-        47512.16
+        46567.31
       ]
     },
     "ethereum": {
-      "usd": 1481.33,
-      "usd_24h_change": -0.46,
-      "usd_market_cap": 181199083367.79144,
+      "usd": 1441.28,
+      "usd_24h_change": -2.21,
+      "usd_market_cap": 176272535863.9552,
       "spark": [
         1768.45,
         1834.53,
@@ -75,13 +75,13 @@
         1449.09,
         1458.02,
         1469.09,
-        1481.33
+        1440.61
       ]
     },
     "solana": {
-      "usd": 58.08,
-      "usd_24h_change": 0.05,
-      "usd_market_cap": 34522140341.393394,
+      "usd": 56.89,
+      "usd_24h_change": -1.43,
+      "usd_market_cap": 33807222262.26785,
       "spark": [
         70.24,
         72.71,
@@ -113,7 +113,7 @@
         57.29,
         57.09,
         57.43,
-        58.11
+        56.77
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Napoleon Hill"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived",
-    "url": "https://www.motor1.com/news/818571/dodge-challenger-hellcat-dune-jump/",
+    "headline": "Oh No: Fiat's Cheapest EV Is Already Being Recalled In The US",
+    "url": "https://www.motor1.com/news/818788/fiat-topolino-door-recall/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

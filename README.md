@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,506 | -1.91% |
-| Ethereum | $1,481.33 | -0.46% |
-| Solana | $58.08 | +0.05% |
+| Bitcoin | $46,611 | -2.67% |
+| Ethereum | $1,441.28 | -2.21% |
+| Solana | $56.89 | -1.43% |
 
-**🚗 Car news:** [This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived](https://www.motor1.com/news/818571/dodge-challenger-hellcat-dune-jump/)
+**🚗 Car news:** [Oh No: Fiat's Cheapest EV Is Already Being Recalled In The US](https://www.motor1.com/news/818788/fiat-topolino-door-recall/)
 
 **📜 On this day, 557:** Constantinople is severely damaged by an earthquake, which cracks the dome of Hagia Sophia. — [Constantinople](https://en.wikipedia.org/wiki/Constantinople)
 
