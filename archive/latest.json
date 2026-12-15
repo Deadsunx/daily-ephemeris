@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T20:16:19.677703+00:00",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T12:27:14.641825+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46611,
-      "usd_24h_change": -2.67,
-      "usd_market_cap": 937840102047.5972,
+      "usd": 45446,
+      "usd_24h_change": -2.91,
+      "usd_market_cap": 914958543062.6521,
       "spark": [
-        64120.24,
         65305.28,
         64840.87,
         64889.41,
@@ -37,15 +36,15 @@
         46947.14,
         47613.85,
         47577.08,
-        46567.31
+        45710.3,
+        45446.0
       ]
     },
     "ethereum": {
-      "usd": 1441.28,
-      "usd_24h_change": -2.21,
-      "usd_market_cap": 176272535863.9552,
+      "usd": 1389.66,
+      "usd_24h_change": -4.19,
+      "usd_market_cap": 169962915526.35327,
       "spark": [
-        1768.45,
         1834.53,
         1819.45,
         1822.96,
@@ -75,15 +74,15 @@
         1449.09,
         1458.02,
         1469.09,
-        1440.61
+        1383.62,
+        1389.8
       ]
     },
     "solana": {
-      "usd": 56.89,
-      "usd_24h_change": -1.43,
-      "usd_market_cap": 33807222262.26785,
+      "usd": 55.88,
+      "usd_24h_change": -2.21,
+      "usd_market_cap": 33295328102.62991,
       "spark": [
-        70.24,
         72.71,
         71.52,
         75.12,
@@ -113,27 +112,28 @@
         57.29,
         57.09,
         57.43,
-        56.77
+        55.85,
+        55.88
       ]
     }
   },
   "quote": {
-    "text": "A goal is a dream with a deadline.",
-    "author": "Napoleon Hill"
+    "text": "You are not only responsible for what you say, but also for what you do not say.",
+    "author": "Martin Luther"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Oh No: Fiat's Cheapest EV Is Already Being Recalled In The US",
-    "url": "https://www.motor1.com/news/818788/fiat-topolino-door-recall/",
+    "headline": "This Rare Acura NSX Sold For $628,000. Here\u2019s What Made It Special",
+    "url": "https://www.motor1.com/news/818889/acura-nsx-zanardi-edition-price/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 557,
-    "text": "Constantinople is severely damaged by an earthquake, which cracks the dome of Hagia Sophia.",
-    "title": "Constantinople",
-    "url": "https://en.wikipedia.org/wiki/Constantinople"
+    "year": 533,
+    "text": "Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum.",
+    "title": "Vandalic War",
+    "url": "https://en.wikipedia.org/wiki/Vandalic_War"
   },
   "github": {
     "login": "Deadsunx",
