@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,446 | -2.91% |
-| Ethereum | $1,389.66 | -4.19% |
-| Solana | $55.88 | -2.21% |
+| Bitcoin | $44,283 | -3.12% |
+| Ethereum | $1,380.76 | -0.24% |
+| Solana | $54.87 | -1.59% |
 
-**🚗 Car news:** [This Rare Acura NSX Sold For $628,000. Here’s What Made It Special](https://www.motor1.com/news/818889/acura-nsx-zanardi-edition-price/)
+**🚗 Car news:** [The EU Could Back Away From Its 2035 Gas Car Ban](https://www.motor1.com/news/818945/eu-parliament-relaxation-combustion-engine-out/)
 
 **📜 On this day, 533:** Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum. — [Vandalic War](https://en.wikipedia.org/wiki/Vandalic_War)
 
