@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T07:36:57.969299+00:00",
+  "fetched_at": "2026-12-16T14:59:12.193793+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 44167,
-      "usd_24h_change": -0.2,
-      "usd_market_cap": 888739653598.0818,
+      "usd": 43306,
+      "usd_24h_change": -3.87,
+      "usd_market_cap": 871516547157.5186,
       "spark": [
         64840.87,
         64889.41,
@@ -37,13 +37,13 @@
         47577.08,
         45710.3,
         44252.25,
-        44164.78
+        43319.59
       ]
     },
     "ethereum": {
-      "usd": 1390.46,
-      "usd_24h_change": 1.61,
-      "usd_market_cap": 170070181955.2486,
+      "usd": 1335.83,
+      "usd_24h_change": -3.86,
+      "usd_market_cap": 163442351002.44833,
       "spark": [
         1819.45,
         1822.96,
@@ -75,13 +75,13 @@
         1469.09,
         1383.62,
         1379.33,
-        1390.5
+        1336.52
       ]
     },
     "solana": {
-      "usd": 55.29,
-      "usd_24h_change": 0.17,
-      "usd_market_cap": 32924482176.33428,
+      "usd": 54.4,
+      "usd_24h_change": -2.39,
+      "usd_market_cap": 32394470704.459457,
       "spark": [
         71.52,
         75.12,
@@ -113,7 +113,7 @@
         57.43,
         55.85,
         54.84,
-        55.29
+        54.4
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Bentley Flying Spur Gets Concert-Quality 21-Speaker Naim System",
-    "url": "https://www.motor1.com/news/818994/bentley-flying-spur-virtuoso-collection/",
+    "headline": "Audi Just Got The Green Light For Its First US Factory",
+    "url": "https://www.motor1.com/news/819057/audi-us-factory-georgia-approval/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
