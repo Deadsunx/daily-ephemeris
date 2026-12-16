@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-15",
-  "fetched_at": "2026-12-15T23:57:49.412056+00:00",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T07:36:57.969299+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 44283,
-      "usd_24h_change": -3.12,
-      "usd_market_cap": 890959026163.8519,
+      "usd": 44167,
+      "usd_24h_change": -0.2,
+      "usd_market_cap": 888739653598.0818,
       "spark": [
-        65305.28,
         64840.87,
         64889.41,
         62996.68,
@@ -37,15 +36,15 @@
         47613.85,
         47577.08,
         45710.3,
-        44306.02
+        44252.25,
+        44164.78
       ]
     },
     "ethereum": {
-      "usd": 1380.76,
-      "usd_24h_change": -0.24,
-      "usd_market_cap": 168831302359.23627,
+      "usd": 1390.46,
+      "usd_24h_change": 1.61,
+      "usd_market_cap": 170070181955.2486,
       "spark": [
-        1834.53,
         1819.45,
         1822.96,
         1775.1,
@@ -75,15 +74,15 @@
         1458.02,
         1469.09,
         1383.62,
-        1381.74
+        1379.33,
+        1390.5
       ]
     },
     "solana": {
-      "usd": 54.87,
-      "usd_24h_change": -1.59,
-      "usd_market_cap": 32663676949.88304,
+      "usd": 55.29,
+      "usd_24h_change": 0.17,
+      "usd_market_cap": 32924482176.33428,
       "spark": [
-        72.71,
         71.52,
         75.12,
         73.56,
@@ -113,27 +112,28 @@
         57.09,
         57.43,
         55.85,
-        54.88
+        54.84,
+        55.29
       ]
     }
   },
   "quote": {
-    "text": "You are not only responsible for what you say, but also for what you do not say.",
-    "author": "Martin Luther"
+    "text": "A dream you dream alone is only a dream. A dream you dream together is reality.",
+    "author": "Yoko Ono"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "The EU Could Back Away From Its 2035 Gas Car Ban",
-    "url": "https://www.motor1.com/news/818945/eu-parliament-relaxation-combustion-engine-out/",
+    "headline": "Bentley Flying Spur Gets Concert-Quality 21-Speaker Naim System",
+    "url": "https://www.motor1.com/news/818994/bentley-flying-spur-virtuoso-collection/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
     "year": 533,
-    "text": "Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum.",
-    "title": "Vandalic War",
-    "url": "https://en.wikipedia.org/wiki/Vandalic_War"
+    "text": "The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes.",
+    "title": "Digest (Roman law)",
+    "url": "https://en.wikipedia.org/wiki/Digest_(Roman_law)"
   },
   "github": {
     "login": "Deadsunx",

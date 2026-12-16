@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-15
+### 📅 Latest snapshot — 2026-12-16
 
-> *"You are not only responsible for what you say, but also for what you do not say."* — **Martin Luther**
+> *"A dream you dream alone is only a dream. A dream you dream together is reality."* — **Yoko Ono**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $44,283 | -3.12% |
-| Ethereum | $1,380.76 | -0.24% |
-| Solana | $54.87 | -1.59% |
+| Bitcoin | $44,167 | -0.2% |
+| Ethereum | $1,390.46 | +1.61% |
+| Solana | $55.29 | +0.17% |
 
-**🚗 Car news:** [The EU Could Back Away From Its 2035 Gas Car Ban](https://www.motor1.com/news/818945/eu-parliament-relaxation-combustion-engine-out/)
+**🚗 Car news:** [Bentley Flying Spur Gets Concert-Quality 21-Speaker Naim System](https://www.motor1.com/news/818994/bentley-flying-spur-virtuoso-collection/)
 
-**📜 On this day, 533:** Vandalic War: Byzantine general Belisarius defeats the Vandals, commanded by King Gelimer, at the Battle of Tricamarum. — [Vandalic War](https://en.wikipedia.org/wiki/Vandalic_War)
+**📜 On this day, 533:** The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes. — [Digest (Roman law)](https://en.wikipedia.org/wiki/Digest_(Roman_law))
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
