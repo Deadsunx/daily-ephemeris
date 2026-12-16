@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T14:59:12.193793+00:00",
+  "fetched_at": "2026-12-16T22:53:19.652588+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 43306,
-      "usd_24h_change": -3.87,
-      "usd_market_cap": 871516547157.5186,
+      "usd": 43940,
+      "usd_24h_change": -2.37,
+      "usd_market_cap": 884029470250.9652,
       "spark": [
         64840.87,
         64889.41,
@@ -37,13 +37,13 @@
         47577.08,
         45710.3,
         44252.25,
-        43319.59
+        43804.59
       ]
     },
     "ethereum": {
-      "usd": 1335.83,
-      "usd_24h_change": -3.86,
-      "usd_market_cap": 163442351002.44833,
+      "usd": 1353.63,
+      "usd_24h_change": -3.4,
+      "usd_market_cap": 165755641243.31033,
       "spark": [
         1819.45,
         1822.96,
@@ -75,13 +75,13 @@
         1469.09,
         1383.62,
         1379.33,
-        1336.52
+        1350.77
       ]
     },
     "solana": {
-      "usd": 54.4,
-      "usd_24h_change": -2.39,
-      "usd_market_cap": 32394470704.459457,
+      "usd": 54.29,
+      "usd_24h_change": -2.56,
+      "usd_market_cap": 32333204358.52384,
       "spark": [
         71.52,
         75.12,
@@ -113,7 +113,7 @@
         57.43,
         55.85,
         54.84,
-        54.4
+        54.29
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Yoko Ono"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Audi Just Got The Green Light For Its First US Factory",
-    "url": "https://www.motor1.com/news/819057/audi-us-factory-georgia-approval/",
+    "headline": "Citro\u00ebn Says Production 2CV Won't Lose Its Quirkiness",
+    "url": "https://www.motor1.com/news/819127/citroen-2cv-concept-production-version/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
