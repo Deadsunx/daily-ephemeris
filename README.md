@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,473 | +4.08% |
-| Ethereum | $1,422.07 | +4.22% |
-| Solana | $56.96 | +3.36% |
+| Bitcoin | $45,854 | +4.9% |
+| Ethereum | $1,491.18 | +10.32% |
+| Solana | $57.86 | +7.36% |
 
-**🚗 Car news:** [BYD Denza Z Crushes Porsche's Nürburgring EV Record](https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/)
+**🚗 Car news:** [Stellantis Pushes Supplier Payments Into 2027 Amid Financial Pressures (Update)](https://www.motor1.com/news/819141/stellantis-supplier-payments-2027/)
 
 **📜 On this day, -497:** The first Saturnalia festival is celebrated in ancient Rome. — [Saturnalia](https://en.wikipedia.org/wiki/Saturnalia)
 

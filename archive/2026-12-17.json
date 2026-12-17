@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T10:42:47.189794+00:00",
+  "fetched_at": "2026-12-17T20:16:52.020094+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45473,
-      "usd_24h_change": 4.08,
-      "usd_market_cap": 914915980661.8032,
+      "usd": 45854,
+      "usd_24h_change": 4.9,
+      "usd_market_cap": 923197566156.411,
       "spark": [
         64889.41,
         62996.68,
@@ -37,13 +37,13 @@
         45710.3,
         44252.25,
         43997.73,
-        45459.29
+        45893.64
       ]
     },
     "ethereum": {
-      "usd": 1422.07,
-      "usd_24h_change": 4.22,
-      "usd_market_cap": 173935817561.19708,
+      "usd": 1491.18,
+      "usd_24h_change": 10.32,
+      "usd_market_cap": 182430010826.5909,
       "spark": [
         1822.96,
         1775.1,
@@ -75,13 +75,13 @@
         1383.62,
         1379.33,
         1359.26,
-        1421.64
+        1491.19
       ]
     },
     "solana": {
-      "usd": 56.96,
-      "usd_24h_change": 3.36,
-      "usd_market_cap": 33930773956.638275,
+      "usd": 57.86,
+      "usd_24h_change": 7.36,
+      "usd_market_cap": 34462522767.90325,
       "spark": [
         75.12,
         73.56,
@@ -113,7 +113,7 @@
         55.85,
         54.84,
         54.17,
-        56.94
+        57.86
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "BYD Denza Z Crushes Porsche's N\u00fcrburgring EV Record",
-    "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
+    "headline": "Stellantis Pushes Supplier Payments Into 2027 Amid Financial Pressures (Update)",
+    "url": "https://www.motor1.com/news/819141/stellantis-supplier-payments-2027/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
