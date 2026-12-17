@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-16
+### 📅 Latest snapshot — 2026-12-17
 
-> *"A dream you dream alone is only a dream. A dream you dream together is reality."* — **Yoko Ono**
+> *"Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy."* — **Robert Kiyosaki**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $43,940 | -2.37% |
-| Ethereum | $1,353.63 | -3.4% |
-| Solana | $54.29 | -2.56% |
+| Bitcoin | $45,473 | +4.08% |
+| Ethereum | $1,422.07 | +4.22% |
+| Solana | $56.96 | +3.36% |
 
-**🚗 Car news:** [Citroën Says Production 2CV Won't Lose Its Quirkiness](https://www.motor1.com/news/819127/citroen-2cv-concept-production-version/)
+**🚗 Car news:** [BYD Denza Z Crushes Porsche's Nürburgring EV Record](https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/)
 
-**📜 On this day, 533:** The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes. — [Digest (Roman law)](https://en.wikipedia.org/wiki/Digest_(Roman_law))
+**📜 On this day, -497:** The first Saturnalia festival is celebrated in ancient Rome. — [Saturnalia](https://en.wikipedia.org/wiki/Saturnalia)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 

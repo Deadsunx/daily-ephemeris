@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-16",
-  "fetched_at": "2026-12-16T22:53:19.652588+00:00",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T10:42:47.189794+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 43940,
-      "usd_24h_change": -2.37,
-      "usd_market_cap": 884029470250.9652,
+      "usd": 45473,
+      "usd_24h_change": 4.08,
+      "usd_market_cap": 914915980661.8032,
       "spark": [
-        64840.87,
         64889.41,
         62996.68,
         61921.36,
@@ -37,15 +36,15 @@
         47577.08,
         45710.3,
         44252.25,
-        43804.59
+        43997.73,
+        45459.29
       ]
     },
     "ethereum": {
-      "usd": 1353.63,
-      "usd_24h_change": -3.4,
-      "usd_market_cap": 165755641243.31033,
+      "usd": 1422.07,
+      "usd_24h_change": 4.22,
+      "usd_market_cap": 173935817561.19708,
       "spark": [
-        1819.45,
         1822.96,
         1775.1,
         1755.59,
@@ -75,15 +74,15 @@
         1469.09,
         1383.62,
         1379.33,
-        1350.77
+        1359.26,
+        1421.64
       ]
     },
     "solana": {
-      "usd": 54.29,
-      "usd_24h_change": -2.56,
-      "usd_market_cap": 32333204358.52384,
+      "usd": 56.96,
+      "usd_24h_change": 3.36,
+      "usd_market_cap": 33930773956.638275,
       "spark": [
-        71.52,
         75.12,
         73.56,
         73.07,
@@ -113,27 +112,28 @@
         57.43,
         55.85,
         54.84,
-        54.29
+        54.17,
+        56.94
       ]
     }
   },
   "quote": {
-    "text": "A dream you dream alone is only a dream. A dream you dream together is reality.",
-    "author": "Yoko Ono"
+    "text": "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.",
+    "author": "Robert Kiyosaki"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Citro\u00ebn Says Production 2CV Won't Lose Its Quirkiness",
-    "url": "https://www.motor1.com/news/819127/citroen-2cv-concept-production-version/",
+    "headline": "BYD Denza Z Crushes Porsche's N\u00fcrburgring EV Record",
+    "url": "https://www.motor1.com/news/819172/denza-z-racing-nurburgring-record/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 533,
-    "text": "The Digest, the great collection of all Roman jurists' law, is issued together with a new official law textbook for legal schools, The Institutes.",
-    "title": "Digest (Roman law)",
-    "url": "https://en.wikipedia.org/wiki/Digest_(Roman_law)"
+    "year": -497,
+    "text": "The first Saturnalia festival is celebrated in ancient Rome.",
+    "title": "Saturnalia",
+    "url": "https://en.wikipedia.org/wiki/Saturnalia"
   },
   "github": {
     "login": "Deadsunx",
