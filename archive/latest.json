@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T20:16:52.020094+00:00",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T10:13:32.769503+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45854,
-      "usd_24h_change": 4.9,
-      "usd_market_cap": 923197566156.411,
+      "usd": 44204,
+      "usd_24h_change": -1.98,
+      "usd_market_cap": 889908634156.4546,
       "spark": [
-        64889.41,
         62996.68,
         61921.36,
         58817.93,
@@ -37,15 +36,15 @@
         45710.3,
         44252.25,
         43997.73,
-        45893.64
+        44773.93,
+        44212.67
       ]
     },
     "ethereum": {
-      "usd": 1491.18,
-      "usd_24h_change": 10.32,
-      "usd_market_cap": 182430010826.5909,
+      "usd": 1422.12,
+      "usd_24h_change": 0.84,
+      "usd_market_cap": 173945634120.9605,
       "spark": [
-        1822.96,
         1775.1,
         1755.59,
         1619.51,
@@ -75,15 +74,15 @@
         1383.62,
         1379.33,
         1359.26,
-        1491.19
+        1435.5,
+        1422.12
       ]
     },
     "solana": {
-      "usd": 57.86,
-      "usd_24h_change": 7.36,
-      "usd_market_cap": 34462522767.90325,
+      "usd": 54.87,
+      "usd_24h_change": -2.74,
+      "usd_market_cap": 32683382320.414536,
       "spark": [
-        75.12,
         73.56,
         73.07,
         68.76,
@@ -113,27 +112,28 @@
         55.85,
         54.84,
         54.17,
-        57.86
+        56.02,
+        54.87
       ]
     }
   },
   "quote": {
-    "text": "Life is much like going to the gym. The most painful part is deciding to go. Once you get past that, it's easy.",
-    "author": "Robert Kiyosaki"
+    "text": "Start the day with love, spend the day with love, fill the day with love and end the day with love.",
+    "author": "Sathya Sai Baba"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Stellantis Pushes Supplier Payments Into 2027 Amid Financial Pressures (Update)",
-    "url": "https://www.motor1.com/news/819141/stellantis-supplier-payments-2027/",
+    "headline": "Spyker Has Sold Its First Car For Cryptocurrency",
+    "url": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": -497,
-    "text": "The first Saturnalia festival is celebrated in ancient Rome.",
-    "title": "Saturnalia",
-    "url": "https://en.wikipedia.org/wiki/Saturnalia"
+    "year": 1118,
+    "text": "The city of Zaragoza is conquered by king Alfonso I of Aragon from the Almoravid.",
+    "title": "Zaragoza",
+    "url": "https://en.wikipedia.org/wiki/Zaragoza"
   },
   "github": {
     "login": "Deadsunx",
