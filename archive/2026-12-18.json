@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T10:13:32.769503+00:00",
+  "fetched_at": "2026-12-18T20:18:21.116139+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 44204,
-      "usd_24h_change": -1.98,
-      "usd_market_cap": 889908634156.4546,
+      "usd": 45616,
+      "usd_24h_change": -0.64,
+      "usd_market_cap": 917937902164.2474,
       "spark": [
         62996.68,
         61921.36,
@@ -37,13 +37,13 @@
         44252.25,
         43997.73,
         44773.93,
-        44212.67
+        45605.65
       ]
     },
     "ethereum": {
-      "usd": 1422.12,
-      "usd_24h_change": 0.84,
-      "usd_market_cap": 173945634120.9605,
+      "usd": 1497.24,
+      "usd_24h_change": 0.45,
+      "usd_market_cap": 183125831204.39188,
       "spark": [
         1775.1,
         1755.59,
@@ -75,13 +75,13 @@
         1379.33,
         1359.26,
         1435.5,
-        1422.12
+        1497.5
       ]
     },
     "solana": {
-      "usd": 54.87,
-      "usd_24h_change": -2.74,
-      "usd_market_cap": 32683382320.414536,
+      "usd": 57.54,
+      "usd_24h_change": -0.6,
+      "usd_market_cap": 34276588937.98241,
       "spark": [
         73.56,
         73.07,
@@ -113,7 +113,7 @@
         54.84,
         54.17,
         56.02,
-        54.87
+        57.55
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Sathya Sai Baba"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Spyker Has Sold Its First Car For Cryptocurrency",
-    "url": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
+    "headline": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
+    "url": "https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

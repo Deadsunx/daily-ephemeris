@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $44,204 | -1.98% |
-| Ethereum | $1,422.12 | +0.84% |
-| Solana | $54.87 | -2.74% |
+| Bitcoin | $45,616 | -0.64% |
+| Ethereum | $1,497.24 | +0.45% |
+| Solana | $57.54 | -0.6% |
 
-**🚗 Car news:** [Spyker Has Sold Its First Car For Cryptocurrency](https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/)
+**🚗 Car news:** [Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System](https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/)
 
 **📜 On this day, 1118:** The city of Zaragoza is conquered by king Alfonso I of Aragon from the Almoravid. — [Zaragoza](https://en.wikipedia.org/wiki/Zaragoza)
 
