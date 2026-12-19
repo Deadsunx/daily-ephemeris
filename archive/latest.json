@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-18T20:18:21.116139+00:00",
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T09:47:24.948518+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45616,
-      "usd_24h_change": -0.64,
-      "usd_market_cap": 917937902164.2474,
+      "usd": 46956,
+      "usd_24h_change": 5.51,
+      "usd_market_cap": 945438870647.2885,
       "spark": [
-        62996.68,
         61921.36,
         58817.93,
         60121.3,
@@ -37,15 +36,15 @@
         44252.25,
         43997.73,
         44773.93,
-        45605.65
+        45715.36,
+        46955.9
       ]
     },
     "ethereum": {
-      "usd": 1497.24,
-      "usd_24h_change": 0.45,
-      "usd_market_cap": 183125831204.39188,
+      "usd": 1565.65,
+      "usd_24h_change": 9.56,
+      "usd_market_cap": 191577783283.53046,
       "spark": [
-        1775.1,
         1755.59,
         1619.51,
         1682.85,
@@ -75,15 +74,15 @@
         1379.33,
         1359.26,
         1435.5,
-        1497.5
+        1514.81,
+        1565.48
       ]
     },
     "solana": {
-      "usd": 57.54,
-      "usd_24h_change": -0.6,
-      "usd_market_cap": 34276588937.98241,
+      "usd": 60.15,
+      "usd_24h_change": 8.98,
+      "usd_market_cap": 35833980936.735565,
       "spark": [
-        73.56,
         73.07,
         68.76,
         70.2,
@@ -113,13 +112,14 @@
         54.84,
         54.17,
         56.02,
-        57.55
+        57.69,
+        60.15
       ]
     }
   },
   "quote": {
-    "text": "Start the day with love, spend the day with love, fill the day with love and end the day with love.",
-    "author": "Sathya Sai Baba"
+    "text": "Others have seen what is and asked why. I have seen what could be and asked why not",
+    "author": "Pablo Picasso"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
@@ -130,19 +130,12 @@
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 1118,
-    "text": "The city of Zaragoza is conquered by king Alfonso I of Aragon from the Almoravid.",
-    "title": "Zaragoza",
-    "url": "https://en.wikipedia.org/wiki/Zaragoza"
+    "year": 653,
+    "text": "Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople.",
+    "title": "Pope Martin I",
+    "url": "https://en.wikipedia.org/wiki/Pope_Martin_I"
   },
   "github": {
-    "login": "Deadsunx",
-    "name": "Oumar Tirera",
-    "public_repos": 11,
-    "followers": 7,
-    "following": 12,
-    "created_at": "2022-05-12T17:33:47Z",
-    "html_url": "https://github.com/Deadsunx",
-    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
+    "error": "HTTP Error 403: rate limit exceeded"
   }
 }
