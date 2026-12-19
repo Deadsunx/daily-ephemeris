@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "fetched_at": "2026-12-19T09:47:24.948518+00:00",
+  "fetched_at": "2026-12-19T19:29:52.856321+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46956,
-      "usd_24h_change": 5.51,
-      "usd_market_cap": 945438870647.2885,
+      "usd": 46987,
+      "usd_24h_change": 2.75,
+      "usd_market_cap": 945655353231.7532,
       "spark": [
         61921.36,
         58817.93,
@@ -37,13 +37,13 @@
         43997.73,
         44773.93,
         45715.36,
-        46955.9
+        46980.28
       ]
     },
     "ethereum": {
-      "usd": 1565.65,
-      "usd_24h_change": 9.56,
-      "usd_market_cap": 191577783283.53046,
+      "usd": 1548.1,
+      "usd_24h_change": 3.37,
+      "usd_market_cap": 189329053788.75082,
       "spark": [
         1755.59,
         1619.51,
@@ -75,13 +75,13 @@
         1359.26,
         1435.5,
         1514.81,
-        1565.48
+        1548.52
       ]
     },
     "solana": {
-      "usd": 60.15,
-      "usd_24h_change": 8.98,
-      "usd_market_cap": 35833980936.735565,
+      "usd": 59.88,
+      "usd_24h_change": 3.73,
+      "usd_market_cap": 35665913384.179016,
       "spark": [
         73.07,
         68.76,
@@ -113,7 +113,7 @@
         54.17,
         56.02,
         57.69,
-        60.15
+        59.88
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
-    "url": "https://www.motor1.com/news/819441/bugatti-tourbillon-door-panels-music/",
+    "headline": "This Man Has An Incredible Ford Mustang Collection. Here's What's Inside",
+    "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
@@ -136,6 +136,13 @@
     "url": "https://en.wikipedia.org/wiki/Pope_Martin_I"
   },
   "github": {
-    "error": "HTTP Error 403: rate limit exceeded"
+    "login": "Deadsunx",
+    "name": "Oumar Tirera",
+    "public_repos": 11,
+    "followers": 7,
+    "following": 12,
+    "created_at": "2022-05-12T17:33:47Z",
+    "html_url": "https://github.com/Deadsunx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/105452066?v=4"
   }
 }
