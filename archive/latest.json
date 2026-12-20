@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-19",
-  "fetched_at": "2026-12-19T19:29:52.856321+00:00",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T09:51:08.698046+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46987,
-      "usd_24h_change": 2.75,
-      "usd_market_cap": 945655353231.7532,
+      "usd": 46482,
+      "usd_24h_change": -1.03,
+      "usd_market_cap": 935528951168.2681,
       "spark": [
-        61921.36,
         58817.93,
         60121.3,
         61172.02,
@@ -37,15 +36,15 @@
         43997.73,
         44773.93,
         45715.36,
-        46980.28
+        47042.9,
+        46490.08
       ]
     },
     "ethereum": {
-      "usd": 1548.1,
-      "usd_24h_change": 3.37,
-      "usd_market_cap": 189329053788.75082,
+      "usd": 1549.8,
+      "usd_24h_change": -0.99,
+      "usd_market_cap": 189578120183.8337,
       "spark": [
-        1755.59,
         1619.51,
         1682.85,
         1721.62,
@@ -75,15 +74,15 @@
         1359.26,
         1435.5,
         1514.81,
-        1548.52
+        1563.25,
+        1550.04
       ]
     },
     "solana": {
-      "usd": 59.88,
-      "usd_24h_change": 3.73,
-      "usd_market_cap": 35665913384.179016,
+      "usd": 59.67,
+      "usd_24h_change": -0.79,
+      "usd_market_cap": 35564022118.31482,
       "spark": [
-        73.07,
         68.76,
         70.2,
         70.61,
@@ -113,13 +112,14 @@
         54.17,
         56.02,
         57.69,
-        59.88
+        60.26,
+        59.68
       ]
     }
   },
   "quote": {
-    "text": "Others have seen what is and asked why. I have seen what could be and asked why not",
-    "author": "Pablo Picasso"
+    "text": "Health is the greatest of all possessions.",
+    "author": "Jonathan Swift"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
@@ -130,10 +130,10 @@
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 653,
-    "text": "Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople.",
-    "title": "Pope Martin I",
-    "url": "https://en.wikipedia.org/wiki/Pope_Martin_I"
+    "year": 69,
+    "text": "Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian.",
+    "title": "AD 69",
+    "url": "https://en.wikipedia.org/wiki/AD_69"
   },
   "github": {
     "login": "Deadsunx",

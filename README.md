@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-19
+### 📅 Latest snapshot — 2026-12-20
 
-> *"Others have seen what is and asked why. I have seen what could be and asked why not"* — **Pablo Picasso**
+> *"Health is the greatest of all possessions."* — **Jonathan Swift**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $46,987 | +2.75% |
-| Ethereum | $1,548.1 | +3.37% |
-| Solana | $59.88 | +3.73% |
+| Bitcoin | $46,482 | -1.03% |
+| Ethereum | $1,549.8 | -0.99% |
+| Solana | $59.67 | -0.79% |
 
 **🚗 Car news:** [This Man Has An Incredible Ford Mustang Collection. Here's What's Inside](https://www.motor1.com/news/819388/ford-mustang-collection-video/)
 
-**📜 On this day, 653:** Pope Martin I, having been abducted by Byzantine authorities from Rome for his opposition to Monothelitism, is tried in Constantinople. — [Pope Martin I](https://en.wikipedia.org/wiki/Pope_Martin_I)
+**📜 On this day, 69:** Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
 
