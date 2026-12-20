@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "fetched_at": "2026-12-20T09:51:08.698046+00:00",
+  "fetched_at": "2026-12-20T19:46:52.530732+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46482,
-      "usd_24h_change": -1.03,
-      "usd_market_cap": 935528951168.2681,
+      "usd": 46871,
+      "usd_24h_change": -0.29,
+      "usd_market_cap": 943315384744.8241,
       "spark": [
         58817.93,
         60121.3,
@@ -37,13 +37,13 @@
         44773.93,
         45715.36,
         47042.9,
-        46490.08
+        46871.7
       ]
     },
     "ethereum": {
-      "usd": 1549.8,
-      "usd_24h_change": -0.99,
-      "usd_market_cap": 189578120183.8337,
+      "usd": 1552.69,
+      "usd_24h_change": 0.31,
+      "usd_market_cap": 189927538744.8273,
       "spark": [
         1619.51,
         1682.85,
@@ -75,13 +75,13 @@
         1435.5,
         1514.81,
         1563.25,
-        1550.04
+        1552.71
       ]
     },
     "solana": {
-      "usd": 59.67,
-      "usd_24h_change": -0.79,
-      "usd_market_cap": 35564022118.31482,
+      "usd": 60.37,
+      "usd_24h_change": 0.84,
+      "usd_market_cap": 35975048108.50665,
       "spark": [
         68.76,
         70.2,
@@ -113,7 +113,7 @@
         56.02,
         57.69,
         60.26,
-        59.68
+        60.37
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "This Man Has An Incredible Ford Mustang Collection. Here's What's Inside",
-    "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
+    "headline": "This BMW Engine Looked Perfect. Then A Mechanic Found The Problem",
+    "url": "https://www.motor1.com/news/819363/bmw-740i-b58-engine-teardown/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
