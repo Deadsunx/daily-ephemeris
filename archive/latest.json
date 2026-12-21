@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "fetched_at": "2026-12-21T11:25:28.682941+00:00",
+  "fetched_at": "2026-12-21T22:50:01.961488+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45214,
-      "usd_24h_change": -2.66,
-      "usd_market_cap": 909671418455.0804,
+      "usd": 45100,
+      "usd_24h_change": -1.73,
+      "usd_market_cap": 907671732012.3075,
       "spark": [
         60121.3,
         61172.02,
@@ -37,13 +37,13 @@
         45715.36,
         47042.9,
         46416.44,
-        45215.74
+        45099.51
       ]
     },
     "ethereum": {
-      "usd": 1493.84,
-      "usd_24h_change": -3.59,
-      "usd_market_cap": 182523548220.52924,
+      "usd": 1486.48,
+      "usd_24h_change": -2.34,
+      "usd_market_cap": 181695599511.69525,
       "spark": [
         1682.85,
         1721.62,
@@ -75,13 +75,13 @@
         1514.81,
         1563.25,
         1540.71,
-        1493.87
+        1485.37
       ]
     },
     "solana": {
-      "usd": 57.91,
-      "usd_24h_change": -3.3,
-      "usd_market_cap": 34487051911.09763,
+      "usd": 58.0,
+      "usd_24h_change": -1.06,
+      "usd_market_cap": 34566069947.78906,
       "spark": [
         70.2,
         70.61,
@@ -113,7 +113,7 @@
         57.69,
         60.26,
         59.47,
-        57.93
+        58.0
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "The BMW 230I Is Dead, And Getting Into A 2-Series Just Got A Lot More Expensive",
-    "url": "https://www.motor1.com/news/819525/bmw-2-series-coupe-lineup/",
+    "headline": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
+    "url": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
@@ -139,7 +139,7 @@
     "login": "Deadsunx",
     "name": "Oumar Tirera",
     "public_repos": 11,
-    "followers": 7,
+    "followers": 8,
     "following": 12,
     "created_at": "2022-05-12T17:33:47Z",
     "html_url": "https://github.com/Deadsunx",

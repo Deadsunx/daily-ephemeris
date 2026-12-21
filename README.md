@@ -43,14 +43,14 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,214 | -2.66% |
-| Ethereum | $1,493.84 | -3.59% |
-| Solana | $57.91 | -3.3% |
+| Bitcoin | $45,100 | -1.73% |
+| Ethereum | $1,486.48 | -2.34% |
+| Solana | $58.0 | -1.06% |
 
-**🚗 Car news:** [The BMW 230I Is Dead, And Getting Into A 2-Series Just Got A Lot More Expensive](https://www.motor1.com/news/819525/bmw-2-series-coupe-lineup/)
+**🚗 Car news:** [Chinese Car Boss Says Europe And Japan 'Have Already Lost'](https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/)
 
 **📜 On this day, 69:** The Roman Senate declares Vespasian emperor of Rome, the last in the Year of the Four Emperors. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
 
-**🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 7 followers
+**🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
 <!-- LATEST:END -->
