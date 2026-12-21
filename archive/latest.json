@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-20",
-  "fetched_at": "2026-12-20T19:46:52.530732+00:00",
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T11:25:28.682941+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 46871,
-      "usd_24h_change": -0.29,
-      "usd_market_cap": 943315384744.8241,
+      "usd": 45214,
+      "usd_24h_change": -2.66,
+      "usd_market_cap": 909671418455.0804,
       "spark": [
-        58817.93,
         60121.3,
         61172.02,
         61227.55,
@@ -37,15 +36,15 @@
         44773.93,
         45715.36,
         47042.9,
-        46871.7
+        46416.44,
+        45215.74
       ]
     },
     "ethereum": {
-      "usd": 1552.69,
-      "usd_24h_change": 0.31,
-      "usd_market_cap": 189927538744.8273,
+      "usd": 1493.84,
+      "usd_24h_change": -3.59,
+      "usd_market_cap": 182523548220.52924,
       "spark": [
-        1619.51,
         1682.85,
         1721.62,
         1709.32,
@@ -75,15 +74,15 @@
         1435.5,
         1514.81,
         1563.25,
-        1552.71
+        1540.71,
+        1493.87
       ]
     },
     "solana": {
-      "usd": 60.37,
-      "usd_24h_change": 0.84,
-      "usd_market_cap": 35975048108.50665,
+      "usd": 57.91,
+      "usd_24h_change": -3.3,
+      "usd_market_cap": 34487051911.09763,
       "spark": [
-        68.76,
         70.2,
         70.61,
         71.99,
@@ -113,25 +112,26 @@
         56.02,
         57.69,
         60.26,
-        60.37
+        59.47,
+        57.93
       ]
     }
   },
   "quote": {
-    "text": "Health is the greatest of all possessions.",
-    "author": "Jonathan Swift"
+    "text": "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.",
+    "author": "Mother Teresa"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "This BMW Engine Looked Perfect. Then A Mechanic Found The Problem",
-    "url": "https://www.motor1.com/news/819363/bmw-740i-b58-engine-teardown/",
+    "headline": "The BMW 230I Is Dead, And Getting Into A 2-Series Just Got A Lot More Expensive",
+    "url": "https://www.motor1.com/news/819525/bmw-2-series-coupe-lineup/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
     "year": 69,
-    "text": "Antonius Primus enters Rome to claim the title of Emperor for Nero's former general Vespasian.",
+    "text": "The Roman Senate declares Vespasian emperor of Rome, the last in the Year of the Four Emperors.",
     "title": "AD 69",
     "url": "https://en.wikipedia.org/wiki/AD_69"
   },
