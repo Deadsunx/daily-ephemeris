@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T22:50:01.961488+00:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T10:56:19.843692+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45100,
-      "usd_24h_change": -1.73,
-      "usd_market_cap": 907671732012.3075,
+      "usd": 45586,
+      "usd_24h_change": 0.98,
+      "usd_market_cap": 917616069049.5266,
       "spark": [
-        60121.3,
         61172.02,
         61227.55,
         59758.92,
@@ -37,15 +36,15 @@
         45715.36,
         47042.9,
         46416.44,
-        45099.51
+        44995.41,
+        45586.23
       ]
     },
     "ethereum": {
-      "usd": 1486.48,
-      "usd_24h_change": -2.34,
-      "usd_market_cap": 181695599511.69525,
+      "usd": 1477.59,
+      "usd_24h_change": -0.98,
+      "usd_market_cap": 180755909926.10977,
       "spark": [
-        1682.85,
         1721.62,
         1709.32,
         1677.95,
@@ -75,15 +74,15 @@
         1514.81,
         1563.25,
         1540.71,
-        1485.37
+        1485.78,
+        1477.59
       ]
     },
     "solana": {
-      "usd": 58.0,
-      "usd_24h_change": -1.06,
-      "usd_market_cap": 34566069947.78906,
+      "usd": 57.78,
+      "usd_24h_change": -0.2,
+      "usd_market_cap": 34439101369.07172,
       "spark": [
-        70.2,
         70.61,
         71.99,
         69.62,
@@ -113,25 +112,26 @@
         57.69,
         60.26,
         59.47,
-        58.0
+        57.98,
+        57.78
       ]
     }
   },
   "quote": {
-    "text": "We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop.",
-    "author": "Mother Teresa"
+    "text": "Facts are the enemy of truth.",
+    "author": "Miguel de Cervantes"
   },
   "nasa": {
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Chinese Car Boss Says Europe And Japan 'Have Already Lost'",
-    "url": "https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/",
+    "headline": "Bugatti Explains What It Takes To Own A Truly One-Of-One Supercar",
+    "url": "https://www.motor1.com/news/819704/bugatti-one-off-commissions-access/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
     "year": 69,
-    "text": "The Roman Senate declares Vespasian emperor of Rome, the last in the Year of the Four Emperors.",
+    "text": "Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs.",
     "title": "AD 69",
     "url": "https://en.wikipedia.org/wiki/AD_69"
   },

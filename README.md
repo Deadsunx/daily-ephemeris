@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-21
+### 📅 Latest snapshot — 2026-12-22
 
-> *"We ourselves feel that what we are doing is just a drop in the ocean. But the ocean would be less because of that missing drop."* — **Mother Teresa**
+> *"Facts are the enemy of truth."* — **Miguel de Cervantes**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,100 | -1.73% |
-| Ethereum | $1,486.48 | -2.34% |
-| Solana | $58.0 | -1.06% |
+| Bitcoin | $45,586 | +0.98% |
+| Ethereum | $1,477.59 | -0.98% |
+| Solana | $57.78 | -0.2% |
 
-**🚗 Car news:** [Chinese Car Boss Says Europe And Japan 'Have Already Lost'](https://www.motor1.com/news/819609/chinese-automakers-winning-ev-race/)
+**🚗 Car news:** [Bugatti Explains What It Takes To Own A Truly One-Of-One Supercar](https://www.motor1.com/news/819704/bugatti-one-off-commissions-access/)
 
-**📜 On this day, 69:** The Roman Senate declares Vespasian emperor of Rome, the last in the Year of the Four Emperors. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
+**📜 On this day, 69:** Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
