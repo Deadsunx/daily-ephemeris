@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "fetched_at": "2026-12-22T10:56:19.843692+00:00",
+  "fetched_at": "2026-12-22T21:14:15.671098+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 45586,
-      "usd_24h_change": 0.98,
-      "usd_market_cap": 917616069049.5266,
+      "usd": 47306,
+      "usd_24h_change": 5.42,
+      "usd_market_cap": 952286488751.5271,
       "spark": [
         61172.02,
         61227.55,
@@ -37,13 +37,13 @@
         47042.9,
         46416.44,
         44995.41,
-        45586.23
+        47308.55
       ]
     },
     "ethereum": {
-      "usd": 1477.59,
-      "usd_24h_change": -0.98,
-      "usd_market_cap": 180755909926.10977,
+      "usd": 1530.78,
+      "usd_24h_change": 3.81,
+      "usd_market_cap": 187254044241.94492,
       "spark": [
         1721.62,
         1709.32,
@@ -75,13 +75,13 @@
         1563.25,
         1540.71,
         1485.78,
-        1477.59
+        1529.75
       ]
     },
     "solana": {
-      "usd": 57.78,
-      "usd_24h_change": -0.2,
-      "usd_market_cap": 34439101369.07172,
+      "usd": 60.12,
+      "usd_24h_change": 4.97,
+      "usd_market_cap": 35859154182.38832,
       "spark": [
         70.61,
         71.99,
@@ -113,7 +113,7 @@
         60.26,
         59.47,
         57.98,
-        57.78
+        60.08
       ]
     }
   },
@@ -122,12 +122,12 @@
     "author": "Miguel de Cervantes"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Bugatti Explains What It Takes To Own A Truly One-Of-One Supercar",
-    "url": "https://www.motor1.com/news/819704/bugatti-one-off-commissions-access/",
-    "source": "https://www.motor1.com/rss/news/all/"
+    "headline": "Subaru\u2019s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs",
+    "url": "https://www.caranddriver.com/news/a74773461/subaru-uncharted-wilderness-teaser/",
+    "source": "https://www.caranddriver.com/rss/all.xml/"
   },
   "onthisday": {
     "year": 69,

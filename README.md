@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $45,586 | +0.98% |
-| Ethereum | $1,477.59 | -0.98% |
-| Solana | $57.78 | -0.2% |
+| Bitcoin | $47,306 | +5.42% |
+| Ethereum | $1,530.78 | +3.81% |
+| Solana | $60.12 | +4.97% |
 
-**🚗 Car news:** [Bugatti Explains What It Takes To Own A Truly One-Of-One Supercar](https://www.motor1.com/news/819704/bugatti-one-off-commissions-access/)
+**🚗 Car news:** [Subaru’s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs](https://www.caranddriver.com/news/a74773461/subaru-uncharted-wilderness-teaser/)
 
 **📜 On this day, 69:** Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
 
