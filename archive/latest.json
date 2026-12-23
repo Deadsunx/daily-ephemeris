@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T21:14:15.671098+00:00",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T11:04:53.715755+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47306,
-      "usd_24h_change": 5.42,
-      "usd_market_cap": 952286488751.5271,
+      "usd": 47173,
+      "usd_24h_change": 3.46,
+      "usd_market_cap": 949122813060.5372,
       "spark": [
-        61172.02,
         61227.55,
         59758.92,
         60374.15,
@@ -37,15 +36,15 @@
         47042.9,
         46416.44,
         44995.41,
-        47308.55
+        48022.26,
+        47181.47
       ]
     },
     "ethereum": {
-      "usd": 1530.78,
-      "usd_24h_change": 3.81,
-      "usd_market_cap": 187254044241.94492,
+      "usd": 1514.85,
+      "usd_24h_change": 2.54,
+      "usd_market_cap": 185288126075.57214,
       "spark": [
-        1721.62,
         1709.32,
         1677.95,
         1690.52,
@@ -75,15 +74,15 @@
         1563.25,
         1540.71,
         1485.78,
-        1529.75
+        1546.27,
+        1515.6
       ]
     },
     "solana": {
-      "usd": 60.12,
-      "usd_24h_change": 4.97,
-      "usd_market_cap": 35859154182.38832,
+      "usd": 58.84,
+      "usd_24h_change": 1.75,
+      "usd_market_cap": 35094273015.46829,
       "spark": [
-        70.61,
         71.99,
         69.62,
         70.38,
@@ -113,27 +112,28 @@
         60.26,
         59.47,
         57.98,
-        60.08
+        60.37,
+        58.87
       ]
     }
   },
   "quote": {
-    "text": "Facts are the enemy of truth.",
-    "author": "Miguel de Cervantes"
+    "text": "You are not only responsible for what you say, but also for what you do not say.",
+    "author": "Martin Luther"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Subaru\u2019s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs",
-    "url": "https://www.caranddriver.com/news/a74773461/subaru-uncharted-wilderness-teaser/",
+    "headline": "Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show",
+    "url": "https://www.caranddriver.com/news/a74774960/honda-civic-type-r-hrc-tokyo-auto-show-reveal/",
     "source": "https://www.caranddriver.com/rss/all.xml/"
   },
   "onthisday": {
-    "year": 69,
-    "text": "Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs.",
-    "title": "AD 69",
-    "url": "https://en.wikipedia.org/wiki/AD_69"
+    "year": 484,
+    "text": "The Arian Vandal Kingdom ceases its persecution of Nicene Christianity.",
+    "title": "Arianism",
+    "url": "https://en.wikipedia.org/wiki/Arianism"
   },
   "github": {
     "login": "Deadsunx",

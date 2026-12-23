@@ -2230,5 +2230,18 @@
       "year": 69,
       "title": "AD 69"
     }
+  },
+  {
+    "date": "2026-12-23",
+    "quote": {
+      "text": "You are not only responsible for what you say, but also for what you do not say.",
+      "author": "Martin Luther"
+    },
+    "nasa": null,
+    "car": "Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show",
+    "onthisday": {
+      "year": 484,
+      "title": "Arianism"
+    }
   }
 ]

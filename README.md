@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-22
+### 📅 Latest snapshot — 2026-12-23
 
-> *"Facts are the enemy of truth."* — **Miguel de Cervantes**
+> *"You are not only responsible for what you say, but also for what you do not say."* — **Martin Luther**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,306 | +5.42% |
-| Ethereum | $1,530.78 | +3.81% |
-| Solana | $60.12 | +4.97% |
+| Bitcoin | $47,173 | +3.46% |
+| Ethereum | $1,514.85 | +2.54% |
+| Solana | $58.84 | +1.75% |
 
-**🚗 Car news:** [Subaru’s Off-Road Wilderness Trim Is Finally Coming to One of Its EVs](https://www.caranddriver.com/news/a74773461/subaru-uncharted-wilderness-teaser/)
+**🚗 Car news:** [Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show](https://www.caranddriver.com/news/a74774960/honda-civic-type-r-hrc-tokyo-auto-show-reveal/)
 
-**📜 On this day, 69:** Vespasian is proclaimed Emperor of Rome; his predecessor, Vitellius, attempts to abdicate but is captured and killed at the Gemonian stairs. — [AD 69](https://en.wikipedia.org/wiki/AD_69)
+**📜 On this day, 484:** The Arian Vandal Kingdom ceases its persecution of Nicene Christianity. — [Arianism](https://en.wikipedia.org/wiki/Arianism)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
