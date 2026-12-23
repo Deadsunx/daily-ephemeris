@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,173 | +3.46% |
-| Ethereum | $1,514.85 | +2.54% |
-| Solana | $58.84 | +1.75% |
+| Bitcoin | $47,120 | +0.44% |
+| Ethereum | $1,521.78 | -0.02% |
+| Solana | $59.27 | -0.55% |
 
-**🚗 Car news:** [Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show](https://www.caranddriver.com/news/a74774960/honda-civic-type-r-hrc-tokyo-auto-show-reveal/)
+**🚗 Car news:** [Volvo Says Touchscreens Aren't As Distracting As We Think](https://www.motor1.com/news/819952/volvo-says-touchscreens-arent-distracting/)
 
 **📜 On this day, 484:** The Arian Vandal Kingdom ceases its persecution of Nicene Christianity. — [Arianism](https://en.wikipedia.org/wiki/Arianism)
 

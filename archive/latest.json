@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "fetched_at": "2026-12-23T11:04:53.715755+00:00",
+  "fetched_at": "2026-12-23T21:03:50.339923+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47173,
-      "usd_24h_change": 3.46,
-      "usd_market_cap": 949122813060.5372,
+      "usd": 47120,
+      "usd_24h_change": 0.44,
+      "usd_market_cap": 948101516026.7886,
       "spark": [
         61227.55,
         59758.92,
@@ -37,13 +37,13 @@
         46416.44,
         44995.41,
         48022.26,
-        47181.47
+        47111.26
       ]
     },
     "ethereum": {
-      "usd": 1514.85,
-      "usd_24h_change": 2.54,
-      "usd_market_cap": 185288126075.57214,
+      "usd": 1521.78,
+      "usd_24h_change": -0.02,
+      "usd_market_cap": 186151787033.1262,
       "spark": [
         1709.32,
         1677.95,
@@ -75,13 +75,13 @@
         1540.71,
         1485.78,
         1546.27,
-        1515.6
+        1521.78
       ]
     },
     "solana": {
-      "usd": 58.84,
-      "usd_24h_change": 1.75,
-      "usd_market_cap": 35094273015.46829,
+      "usd": 59.27,
+      "usd_24h_change": -0.55,
+      "usd_market_cap": 35356097507.34437,
       "spark": [
         71.99,
         69.62,
@@ -113,7 +113,7 @@
         59.47,
         57.98,
         60.37,
-        58.87
+        59.27
       ]
     }
   },
@@ -125,9 +125,9 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Honda to Reveal a New HRC-Tuned Civic Type R at the Tokyo Auto Show",
-    "url": "https://www.caranddriver.com/news/a74774960/honda-civic-type-r-hrc-tokyo-auto-show-reveal/",
-    "source": "https://www.caranddriver.com/rss/all.xml/"
+    "headline": "Volvo Says Touchscreens Aren't As Distracting As We Think",
+    "url": "https://www.motor1.com/news/819952/volvo-says-touchscreens-arent-distracting/",
+    "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
     "year": 484,
