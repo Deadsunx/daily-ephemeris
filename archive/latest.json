@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T21:03:50.339923+00:00",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T11:06:01.878626+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47120,
-      "usd_24h_change": 0.44,
-      "usd_market_cap": 948101516026.7886,
+      "usd": 48104,
+      "usd_24h_change": 1.94,
+      "usd_market_cap": 968075311723.8875,
       "spark": [
-        61227.55,
         59758.92,
         60374.15,
         60510.4,
@@ -37,15 +36,15 @@
         46416.44,
         44995.41,
         48022.26,
-        47111.26
+        47005.33,
+        48102.71
       ]
     },
     "ethereum": {
-      "usd": 1521.78,
-      "usd_24h_change": -0.02,
-      "usd_market_cap": 186151787033.1262,
+      "usd": 1561.84,
+      "usd_24h_change": 2.99,
+      "usd_market_cap": 191059126669.9838,
       "spark": [
-        1709.32,
         1677.95,
         1690.52,
         1687.92,
@@ -75,15 +74,15 @@
         1540.71,
         1485.78,
         1546.27,
-        1521.78
+        1524.4,
+        1561.84
       ]
     },
     "solana": {
-      "usd": 59.27,
-      "usd_24h_change": -0.55,
-      "usd_market_cap": 35356097507.34437,
+      "usd": 60.28,
+      "usd_24h_change": 2.26,
+      "usd_market_cap": 35959673632.36891,
       "spark": [
-        71.99,
         69.62,
         70.38,
         70.97,
@@ -113,27 +112,28 @@
         59.47,
         57.98,
         60.37,
-        59.27
+        59.15,
+        60.28
       ]
     }
   },
   "quote": {
-    "text": "You are not only responsible for what you say, but also for what you do not say.",
-    "author": "Martin Luther"
+    "text": "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.",
+    "author": "Eric Hoffer"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Volvo Says Touchscreens Aren't As Distracting As We Think",
-    "url": "https://www.motor1.com/news/819952/volvo-says-touchscreens-arent-distracting/",
+    "headline": "Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV",
+    "url": "https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 484,
-    "text": "The Arian Vandal Kingdom ceases its persecution of Nicene Christianity.",
-    "title": "Arianism",
-    "url": "https://en.wikipedia.org/wiki/Arianism"
+    "year": 502,
+    "text": "Chinese emperor Xiao Yan names Xiao Tong his heir designate.",
+    "title": "AD 502",
+    "url": "https://en.wikipedia.org/wiki/AD_502"
   },
   "github": {
     "login": "Deadsunx",

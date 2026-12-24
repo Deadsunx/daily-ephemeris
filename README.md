@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-23
+### 📅 Latest snapshot — 2026-12-24
 
-> *"You are not only responsible for what you say, but also for what you do not say."* — **Martin Luther**
+> *"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."* — **Eric Hoffer**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $47,120 | +0.44% |
-| Ethereum | $1,521.78 | -0.02% |
-| Solana | $59.27 | -0.55% |
+| Bitcoin | $48,104 | +1.94% |
+| Ethereum | $1,561.84 | +2.99% |
+| Solana | $60.28 | +2.26% |
 
-**🚗 Car news:** [Volvo Says Touchscreens Aren't As Distracting As We Think](https://www.motor1.com/news/819952/volvo-says-touchscreens-arent-distracting/)
+**🚗 Car news:** [Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV](https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/)
 
-**📜 On this day, 484:** The Arian Vandal Kingdom ceases its persecution of Nicene Christianity. — [Arianism](https://en.wikipedia.org/wiki/Arianism)
+**📜 On this day, 502:** Chinese emperor Xiao Yan names Xiao Tong his heir designate. — [AD 502](https://en.wikipedia.org/wiki/AD_502)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
