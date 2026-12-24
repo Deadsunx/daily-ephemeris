@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "fetched_at": "2026-12-24T11:06:01.878626+00:00",
+  "fetched_at": "2026-12-24T21:00:41.048488+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48104,
-      "usd_24h_change": 1.94,
-      "usd_market_cap": 968075311723.8875,
+      "usd": 48538,
+      "usd_24h_change": 2.98,
+      "usd_market_cap": 977115897580.2783,
       "spark": [
         59758.92,
         60374.15,
@@ -37,13 +37,13 @@
         44995.41,
         48022.26,
         47005.33,
-        48102.71
+        48551.21
       ]
     },
     "ethereum": {
-      "usd": 1561.84,
-      "usd_24h_change": 2.99,
-      "usd_market_cap": 191059126669.9838,
+      "usd": 1544.71,
+      "usd_24h_change": 1.54,
+      "usd_market_cap": 189011107609.437,
       "spark": [
         1677.95,
         1690.52,
@@ -75,13 +75,13 @@
         1485.78,
         1546.27,
         1524.4,
-        1561.84
+        1544.97
       ]
     },
     "solana": {
-      "usd": 60.28,
-      "usd_24h_change": 2.26,
-      "usd_market_cap": 35959673632.36891,
+      "usd": 60.25,
+      "usd_24h_change": 1.77,
+      "usd_market_cap": 35941978972.979706,
       "spark": [
         69.62,
         70.38,
@@ -113,7 +113,7 @@
         57.98,
         60.37,
         59.15,
-        60.28
+        60.26
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Eric Hoffer"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV",
-    "url": "https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/",
+    "headline": "Honda Ends 25-Year GM Partnership As Prologue Dies",
+    "url": "https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

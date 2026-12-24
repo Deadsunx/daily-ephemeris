@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,104 | +1.94% |
-| Ethereum | $1,561.84 | +2.99% |
-| Solana | $60.28 | +2.26% |
+| Bitcoin | $48,538 | +2.98% |
+| Ethereum | $1,544.71 | +1.54% |
+| Solana | $60.25 | +1.77% |
 
-**🚗 Car news:** [Court Dismisses JLR Lawsuit Against BYD In Legal Battle Over Ti 7 SUV](https://www.motor1.com/news/819998/jaguar-land-rover-byd-ti7/)
+**🚗 Car news:** [Honda Ends 25-Year GM Partnership As Prologue Dies](https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/)
 
 **📜 On this day, 502:** Chinese emperor Xiao Yan names Xiao Tong his heir designate. — [AD 502](https://en.wikipedia.org/wiki/AD_502)
 
