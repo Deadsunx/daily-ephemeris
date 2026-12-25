@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $50,176 | +4.12% |
-| Ethereum | $1,608.17 | +2.91% |
-| Solana | $62.24 | +3.0% |
+| Bitcoin | $49,387 | +1.79% |
+| Ethereum | $1,573.59 | +1.89% |
+| Solana | $60.88 | +1.06% |
 
-**🚗 Car news:** [Toyota’s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle](https://www.motor1.com/news/820055/toyota-previa-teaser-revival/)
+**🚗 Car news:** [China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent](https://www.motor1.com/news/820053/china-recall-figure-explained/)
 
 **📜 On this day, 36:** Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China. — [30s](https://en.wikipedia.org/wiki/30s)
 

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "fetched_at": "2026-12-25T11:15:50.624538+00:00",
+  "fetched_at": "2026-12-25T21:05:51.763794+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 50176,
-      "usd_24h_change": 4.12,
-      "usd_market_cap": 1010309175268.204,
+      "usd": 49387,
+      "usd_24h_change": 1.79,
+      "usd_market_cap": 993877304097.1029,
       "spark": [
         60374.15,
         60510.4,
@@ -37,13 +37,13 @@
         48022.26,
         47005.33,
         49201.96,
-        50126.09
+        49377.15
       ]
     },
     "ethereum": {
-      "usd": 1608.17,
-      "usd_24h_change": 2.91,
-      "usd_market_cap": 196758376882.7558,
+      "usd": 1573.59,
+      "usd_24h_change": 1.89,
+      "usd_market_cap": 192505034646.8441,
       "spark": [
         1690.52,
         1687.92,
@@ -75,13 +75,13 @@
         1546.27,
         1524.4,
         1560.64,
-        1606.33
+        1573.31
       ]
     },
     "solana": {
-      "usd": 62.24,
-      "usd_24h_change": 3.0,
-      "usd_market_cap": 37138611698.94456,
+      "usd": 60.88,
+      "usd_24h_change": 1.06,
+      "usd_market_cap": 36317397102.8543,
       "spark": [
         70.38,
         70.97,
@@ -113,7 +113,7 @@
         60.37,
         59.15,
         61.21,
-        62.21
+        60.86
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Toyota\u2019s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle",
-    "url": "https://www.motor1.com/news/820055/toyota-previa-teaser-revival/",
+    "headline": "China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent",
+    "url": "https://www.motor1.com/news/820053/china-recall-figure-explained/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
