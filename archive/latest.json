@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-24",
-  "fetched_at": "2026-12-24T21:00:41.048488+00:00",
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T11:15:50.624538+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48538,
-      "usd_24h_change": 2.98,
-      "usd_market_cap": 977115897580.2783,
+      "usd": 50176,
+      "usd_24h_change": 4.12,
+      "usd_market_cap": 1010309175268.204,
       "spark": [
-        59758.92,
         60374.15,
         60510.4,
         59871.67,
@@ -37,15 +36,15 @@
         44995.41,
         48022.26,
         47005.33,
-        48551.21
+        49201.96,
+        50126.09
       ]
     },
     "ethereum": {
-      "usd": 1544.71,
-      "usd_24h_change": 1.54,
-      "usd_market_cap": 189011107609.437,
+      "usd": 1608.17,
+      "usd_24h_change": 2.91,
+      "usd_market_cap": 196758376882.7558,
       "spark": [
-        1677.95,
         1690.52,
         1687.92,
         1661.11,
@@ -75,15 +74,15 @@
         1485.78,
         1546.27,
         1524.4,
-        1544.97
+        1560.64,
+        1606.33
       ]
     },
     "solana": {
-      "usd": 60.25,
-      "usd_24h_change": 1.77,
-      "usd_market_cap": 35941978972.979706,
+      "usd": 62.24,
+      "usd_24h_change": 3.0,
+      "usd_market_cap": 37138611698.94456,
       "spark": [
-        69.62,
         70.38,
         70.97,
         71.59,
@@ -113,27 +112,28 @@
         57.98,
         60.37,
         59.15,
-        60.26
+        61.21,
+        62.21
       ]
     }
   },
   "quote": {
-    "text": "In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists.",
-    "author": "Eric Hoffer"
+    "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
+    "author": "Robin Sharma"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Honda Ends 25-Year GM Partnership As Prologue Dies",
-    "url": "https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/",
+    "headline": "Toyota\u2019s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle",
+    "url": "https://www.motor1.com/news/820055/toyota-previa-teaser-revival/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 502,
-    "text": "Chinese emperor Xiao Yan names Xiao Tong his heir designate.",
-    "title": "AD 502",
-    "url": "https://en.wikipedia.org/wiki/AD_502"
+    "year": 36,
+    "text": "Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China.",
+    "title": "30s",
+    "url": "https://en.wikipedia.org/wiki/30s"
   },
   "github": {
     "login": "Deadsunx",

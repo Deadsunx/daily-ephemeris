@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-24
+### 📅 Latest snapshot — 2026-12-25
 
-> *"In a world of change, the learners shall inherit the earth, while the learned shall find themselves perfectly suited for a world that no longer exists."* — **Eric Hoffer**
+> *"Change is hardest at the beginning, messiest in the middle and best at the end."* — **Robin Sharma**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,538 | +2.98% |
-| Ethereum | $1,544.71 | +1.54% |
-| Solana | $60.25 | +1.77% |
+| Bitcoin | $50,176 | +4.12% |
+| Ethereum | $1,608.17 | +2.91% |
+| Solana | $62.24 | +3.0% |
 
-**🚗 Car news:** [Honda Ends 25-Year GM Partnership As Prologue Dies](https://www.motor1.com/news/820024/honda-gm-partnership-prologue-ev/)
+**🚗 Car news:** [Toyota’s Iconic Egg-Shaped Minivan Could Return As An Electric Vehicle](https://www.motor1.com/news/820055/toyota-previa-teaser-revival/)
 
-**📜 On this day, 502:** Chinese emperor Xiao Yan names Xiao Tong his heir designate. — [AD 502](https://en.wikipedia.org/wiki/AD_502)
+**📜 On this day, 36:** Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China. — [30s](https://en.wikipedia.org/wiki/30s)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
