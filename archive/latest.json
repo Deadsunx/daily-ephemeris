@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-25",
-  "fetched_at": "2026-12-25T21:05:51.763794+00:00",
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T10:45:28.271688+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 49387,
-      "usd_24h_change": 1.79,
-      "usd_market_cap": 993877304097.1029,
+      "usd": 48991,
+      "usd_24h_change": -3.09,
+      "usd_market_cap": 985979677482.2921,
       "spark": [
-        60374.15,
         60510.4,
         59871.67,
         59331.45,
@@ -37,15 +36,15 @@
         48022.26,
         47005.33,
         49201.96,
-        49377.15
+        49860.88,
+        48997.43
       ]
     },
     "ethereum": {
-      "usd": 1573.59,
-      "usd_24h_change": 1.89,
-      "usd_market_cap": 192505034646.8441,
+      "usd": 1565.28,
+      "usd_24h_change": -3.24,
+      "usd_market_cap": 191495161725.69418,
       "spark": [
-        1690.52,
         1687.92,
         1661.11,
         1646.13,
@@ -75,15 +74,15 @@
         1546.27,
         1524.4,
         1560.64,
-        1573.31
+        1587.9,
+        1565.58
       ]
     },
     "solana": {
-      "usd": 60.88,
-      "usd_24h_change": 1.06,
-      "usd_market_cap": 36317397102.8543,
+      "usd": 59.79,
+      "usd_24h_change": -4.4,
+      "usd_market_cap": 35672566847.657104,
       "spark": [
-        70.38,
         70.97,
         71.59,
         70.46,
@@ -113,27 +112,28 @@
         60.37,
         59.15,
         61.21,
-        60.86
+        61.34,
+        59.78
       ]
     }
   },
   "quote": {
-    "text": "Change is hardest at the beginning, messiest in the middle and best at the end.",
-    "author": "Robin Sharma"
+    "text": "Preoccupied with a single leaf you won't see the tree.",
+    "author": "Unknown"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent",
-    "url": "https://www.motor1.com/news/820053/china-recall-figure-explained/",
+    "headline": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
+    "url": "https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 36,
-    "text": "Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China.",
-    "title": "30s",
-    "url": "https://en.wikipedia.org/wiki/30s"
+    "year": 795,
+    "text": "Election of Pope Leo III.",
+    "title": "Pope Leo III",
+    "url": "https://en.wikipedia.org/wiki/Pope_Leo_III"
   },
   "github": {
     "login": "Deadsunx",

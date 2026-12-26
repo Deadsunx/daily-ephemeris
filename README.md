@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-25
+### 📅 Latest snapshot — 2026-12-26
 
-> *"Change is hardest at the beginning, messiest in the middle and best at the end."* — **Robin Sharma**
+> *"Preoccupied with a single leaf you won't see the tree."* — **Unknown**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $49,387 | +1.79% |
-| Ethereum | $1,573.59 | +1.89% |
-| Solana | $60.88 | +1.06% |
+| Bitcoin | $48,991 | -3.09% |
+| Ethereum | $1,565.28 | -3.24% |
+| Solana | $59.79 | -4.4% |
 
-**🚗 Car news:** [China Records 10.8 Million Vehicle Recalls In 2026, Tesla Accounts For 53 Percent](https://www.motor1.com/news/820053/china-recall-figure-explained/)
+**🚗 Car news:** [This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise](https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia/)
 
-**📜 On this day, 36:** Forces of Emperor Guangwu of the Eastern Han, under the command of Wu Han, conquer the separatist Chengjia empire, reuniting China. — [30s](https://en.wikipedia.org/wiki/30s)
+**📜 On this day, 795:** Election of Pope Leo III. — [Pope Leo III](https://en.wikipedia.org/wiki/Pope_Leo_III)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 

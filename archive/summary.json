@@ -2269,5 +2269,18 @@
       "year": 36,
       "title": "30s"
     }
+  },
+  {
+    "date": "2026-12-26",
+    "quote": {
+      "text": "Preoccupied with a single leaf you won't see the tree.",
+      "author": "Unknown"
+    },
+    "nasa": null,
+    "car": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
+    "onthisday": {
+      "year": 795,
+      "title": "Pope Leo III"
+    }
   }
 ]
