@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "fetched_at": "2026-12-26T10:45:28.271688+00:00",
+  "fetched_at": "2026-12-26T19:55:28.673056+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48991,
-      "usd_24h_change": -3.09,
-      "usd_market_cap": 985979677482.2921,
+      "usd": 49460,
+      "usd_24h_change": 0.03,
+      "usd_market_cap": 995353475589.1454,
       "spark": [
         60510.4,
         59871.67,
@@ -37,13 +37,13 @@
         47005.33,
         49201.96,
         49860.88,
-        48997.43
+        49460.24
       ]
     },
     "ethereum": {
-      "usd": 1565.28,
-      "usd_24h_change": -3.24,
-      "usd_market_cap": 191495161725.69418,
+      "usd": 1579.82,
+      "usd_24h_change": 0.3,
+      "usd_market_cap": 193273718029.61127,
       "spark": [
         1687.92,
         1661.11,
@@ -75,13 +75,13 @@
         1524.4,
         1560.64,
         1587.9,
-        1565.58
+        1580.03
       ]
     },
     "solana": {
-      "usd": 59.79,
-      "usd_24h_change": -4.4,
-      "usd_market_cap": 35672566847.657104,
+      "usd": 60.28,
+      "usd_24h_change": -1.11,
+      "usd_market_cap": 35964078939.132645,
       "spark": [
         70.97,
         71.59,
@@ -113,7 +113,7 @@
         59.15,
         61.21,
         61.34,
-        59.78
+        60.28
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Unknown"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
-    "url": "https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia/",
+    "headline": "This Is The Nissan Skyline Coupe Fans Actually Want",
+    "url": "https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

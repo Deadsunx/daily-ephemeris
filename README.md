@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,991 | -3.09% |
-| Ethereum | $1,565.28 | -3.24% |
-| Solana | $59.79 | -4.4% |
+| Bitcoin | $49,460 | +0.03% |
+| Ethereum | $1,579.82 | +0.3% |
+| Solana | $60.28 | -1.11% |
 
-**🚗 Car news:** [This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise](https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia/)
+**🚗 Car news:** [This Is The Nissan Skyline Coupe Fans Actually Want](https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering/)
 
 **📜 On this day, 795:** Election of Pope Leo III. — [Pope Leo III](https://en.wikipedia.org/wiki/Pope_Leo_III)
 
