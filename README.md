@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-26
+### 📅 Latest snapshot — 2026-12-27
 
-> *"Preoccupied with a single leaf you won't see the tree."* — **Unknown**
+> *"It's your life-but only if you make it so."* — **Eleanor Roosevelt**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $49,460 | +0.03% |
-| Ethereum | $1,579.82 | +0.3% |
-| Solana | $60.28 | -1.11% |
+| Bitcoin | $49,718 | +1.24% |
+| Ethereum | $1,591.25 | +1.29% |
+| Solana | $60.3 | +0.54% |
 
-**🚗 Car news:** [This Is The Nissan Skyline Coupe Fans Actually Want](https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering/)
+**🚗 Car news:** [This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life](https://www.motor1.com/news/819959/1981-corvette-detailing-revival/)
 
-**📜 On this day, 795:** Election of Pope Leo III. — [Pope Leo III](https://en.wikipedia.org/wiki/Pope_Leo_III)
+**📜 On this day, 537:** The second Hagia Sophia in Constantinople is consecrated. — [Hagia Sophia](https://en.wikipedia.org/wiki/Hagia_Sophia)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
