@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "fetched_at": "2026-12-27T10:52:47.874594+00:00",
+  "fetched_at": "2026-12-27T20:20:46.481158+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 49718,
-      "usd_24h_change": 1.24,
-      "usd_market_cap": 998042916398.5925,
+      "usd": 50106,
+      "usd_24h_change": 1.52,
+      "usd_market_cap": 1008304920445.4619,
       "spark": [
         59871.67,
         59331.45,
@@ -37,13 +37,13 @@
         49201.96,
         49860.88,
         49303.16,
-        49719.91
+        50104.11
       ]
     },
     "ethereum": {
-      "usd": 1591.25,
-      "usd_24h_change": 1.29,
-      "usd_market_cap": 194638117988.2398,
+      "usd": 1604.86,
+      "usd_24h_change": 1.83,
+      "usd_market_cap": 196340663646.5139,
       "spark": [
         1661.11,
         1646.13,
@@ -75,13 +75,13 @@
         1560.64,
         1587.9,
         1578.02,
-        1591.24
+        1604.86
       ]
     },
     "solana": {
-      "usd": 60.3,
-      "usd_24h_change": 0.54,
-      "usd_market_cap": 35925309720.19216,
+      "usd": 60.91,
+      "usd_24h_change": 1.3,
+      "usd_market_cap": 36347764496.3357,
       "spark": [
         71.59,
         70.46,
@@ -113,7 +113,7 @@
         61.21,
         61.34,
         59.92,
-        60.3
+        60.92
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Eleanor Roosevelt"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life",
-    "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival/",
+    "headline": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+    "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

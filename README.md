@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $49,718 | +1.24% |
-| Ethereum | $1,591.25 | +1.29% |
-| Solana | $60.3 | +0.54% |
+| Bitcoin | $50,106 | +1.52% |
+| Ethereum | $1,604.86 | +1.83% |
+| Solana | $60.91 | +1.3% |
 
-**🚗 Car news:** [This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life](https://www.motor1.com/news/819959/1981-corvette-detailing-revival/)
+**🚗 Car news:** [Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection](https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/)
 
 **📜 On this day, 537:** The second Hagia Sophia in Constantinople is consecrated. — [Hagia Sophia](https://en.wikipedia.org/wiki/Hagia_Sophia)
 
