@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-27",
-  "fetched_at": "2026-12-27T20:20:46.481158+00:00",
+  "date": "2026-12-28",
+  "fetched_at": "2026-12-28T12:43:02.293339+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 50106,
-      "usd_24h_change": 1.52,
-      "usd_market_cap": 1008304920445.4619,
+      "usd": 48314,
+      "usd_24h_change": -2.94,
+      "usd_market_cap": 972284377062.1128,
       "spark": [
-        59871.67,
         59331.45,
         59962.54,
         59551.73,
@@ -37,15 +36,15 @@
         49201.96,
         49860.88,
         49303.16,
-        50104.11
+        49237.52,
+        48316.87
       ]
     },
     "ethereum": {
-      "usd": 1604.86,
-      "usd_24h_change": 1.83,
-      "usd_market_cap": 196340663646.5139,
+      "usd": 1534.78,
+      "usd_24h_change": -3.59,
+      "usd_market_cap": 187741060313.6347,
       "spark": [
-        1661.11,
         1646.13,
         1654.84,
         1663.67,
@@ -75,15 +74,15 @@
         1560.64,
         1587.9,
         1578.02,
-        1604.86
+        1577.57,
+        1534.92
       ]
     },
     "solana": {
-      "usd": 60.91,
-      "usd_24h_change": 1.3,
-      "usd_market_cap": 36347764496.3357,
+      "usd": 58.77,
+      "usd_24h_change": -2.62,
+      "usd_market_cap": 35065240524.116325,
       "spark": [
-        71.59,
         70.46,
         71.32,
         72.48,
@@ -113,27 +112,28 @@
         61.21,
         61.34,
         59.92,
-        60.92
+        59.75,
+        58.8
       ]
     }
   },
   "quote": {
-    "text": "It's your life-but only if you make it so.",
-    "author": "Eleanor Roosevelt"
+    "text": "It is the power of thought that gives man power over nature.",
+    "author": "Hans Christian Andersen"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
-    "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+    "headline": "From Skylines to Supercars: Welcome to Japan's Daikoku Car Scene",
+    "url": "https://www.motor1.com/news/820177/daikoku-japans-famous-car-meet/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 537,
-    "text": "The second Hagia Sophia in Constantinople is consecrated.",
-    "title": "Hagia Sophia",
-    "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"
+    "year": 418,
+    "text": "A papal election begins, resulting in the election of Pope Boniface I.",
+    "title": "Pope Boniface I",
+    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_I"
   },
   "github": {
     "login": "Deadsunx",
