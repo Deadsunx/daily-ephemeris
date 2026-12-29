@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T12:43:02.293339+00:00",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T00:26:38.680310+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48314,
-      "usd_24h_change": -2.94,
-      "usd_market_cap": 972284377062.1128,
+      "usd": 48963,
+      "usd_24h_change": -0.51,
+      "usd_market_cap": 985080185367.7941,
       "spark": [
-        59331.45,
         59962.54,
         59551.73,
         59632.82,
@@ -37,15 +36,15 @@
         49860.88,
         49303.16,
         49237.52,
-        48316.87
+        48988.81,
+        48959.13
       ]
     },
     "ethereum": {
-      "usd": 1534.78,
-      "usd_24h_change": -3.59,
-      "usd_market_cap": 187741060313.6347,
+      "usd": 1572.54,
+      "usd_24h_change": -0.33,
+      "usd_market_cap": 192368161887.53232,
       "spark": [
-        1646.13,
         1654.84,
         1663.67,
         1661.87,
@@ -75,15 +74,15 @@
         1587.9,
         1578.02,
         1577.57,
-        1534.92
+        1573.46,
+        1571.42
       ]
     },
     "solana": {
-      "usd": 58.77,
-      "usd_24h_change": -2.62,
-      "usd_market_cap": 35065240524.116325,
+      "usd": 59.83,
+      "usd_24h_change": 0.2,
+      "usd_market_cap": 35701791688.44104,
       "spark": [
-        70.46,
         71.32,
         72.48,
         72.41,
@@ -113,27 +112,28 @@
         61.34,
         59.92,
         59.75,
-        58.8
+        60.04,
+        59.82
       ]
     }
   },
   "quote": {
-    "text": "It is the power of thought that gives man power over nature.",
-    "author": "Hans Christian Andersen"
+    "text": "The difference between winning and losing is most often not quitting.",
+    "author": "Walt Disney"
   },
   "nasa": {
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "From Skylines to Supercars: Welcome to Japan's Daikoku Car Scene",
-    "url": "https://www.motor1.com/news/820177/daikoku-japans-famous-car-meet/",
+    "headline": "The Ferrari Enzo's Designer Just Teased His Next Supercar",
+    "url": "https://www.motor1.com/news/819826/ken-okuyama-kode28-supercar-prototype-test-photos/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 418,
-    "text": "A papal election begins, resulting in the election of Pope Boniface I.",
-    "title": "Pope Boniface I",
-    "url": "https://en.wikipedia.org/wiki/Pope_Boniface_I"
+    "year": 1094,
+    "text": "Al-Musta'li is installed as Fatimid caliph following the death of his father, Caliph al-Mustansir Billah, resulting in a revolt of his brother Nizar and a split of the Isma'ili movement when Nizar's followers form their Nizari movement.",
+    "title": "Al-Musta'li",
+    "url": "https://en.wikipedia.org/wiki/Al-Musta'li"
   },
   "github": {
     "login": "Deadsunx",
