@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "fetched_at": "2026-12-29T00:26:38.680310+00:00",
+  "fetched_at": "2026-12-29T11:54:22.134082+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48963,
-      "usd_24h_change": -0.51,
-      "usd_market_cap": 985080185367.7941,
+      "usd": 48283,
+      "usd_24h_change": 0.2,
+      "usd_market_cap": 971692032859.9553,
       "spark": [
         59962.54,
         59551.73,
@@ -37,84 +37,20 @@
         49303.16,
         49237.52,
         48988.81,
-        48959.13
+        48268.4
       ]
     },
     "ethereum": {
-      "usd": 1572.54,
-      "usd_24h_change": -0.33,
-      "usd_market_cap": 192368161887.53232,
-      "spark": [
-        1654.84,
-        1663.67,
-        1661.87,
-        1645.41,
-        1614.5,
-        1412.19,
-        1328.51,
-        1431.28,
-        1443.47,
-        1428.58,
-        1510.0,
-        1448.65,
-        1449.09,
-        1458.02,
-        1469.09,
-        1383.62,
-        1379.33,
-        1359.26,
-        1435.5,
-        1514.81,
-        1563.25,
-        1540.71,
-        1485.78,
-        1546.27,
-        1524.4,
-        1560.64,
-        1587.9,
-        1578.02,
-        1577.57,
-        1573.46,
-        1571.42
-      ]
+      "usd": 1548.65,
+      "usd_24h_change": 1.09,
+      "usd_market_cap": 189463407117.52814,
+      "spark": []
     },
     "solana": {
-      "usd": 59.83,
-      "usd_24h_change": 0.2,
-      "usd_market_cap": 35701791688.44104,
-      "spark": [
-        71.32,
-        72.48,
-        72.41,
-        70.46,
-        68.79,
-        57.54,
-        56.57,
-        61.15,
-        59.16,
-        59.69,
-        62.36,
-        57.95,
-        57.29,
-        57.09,
-        57.43,
-        55.85,
-        54.84,
-        54.17,
-        56.02,
-        57.69,
-        60.26,
-        59.47,
-        57.98,
-        60.37,
-        59.15,
-        61.21,
-        61.34,
-        59.92,
-        59.75,
-        60.04,
-        59.82
-      ]
+      "usd": 59.56,
+      "usd_24h_change": 1.67,
+      "usd_market_cap": 35547060890.0207,
+      "spark": []
     }
   },
   "quote": {
@@ -125,8 +61,8 @@
     "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "The Ferrari Enzo's Designer Just Teased His Next Supercar",
-    "url": "https://www.motor1.com/news/819826/ken-okuyama-kode28-supercar-prototype-test-photos/",
+    "headline": "Meet The Suzuki Hayabusa Prototype, A 1,200-Pound Gullwing Sports Car",
+    "url": "https://www.motor1.com/news/820310/suzuki-hayabusa-concept-history/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

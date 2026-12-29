@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,963 | -0.51% |
-| Ethereum | $1,572.54 | -0.33% |
-| Solana | $59.83 | +0.2% |
+| Bitcoin | $48,283 | +0.2% |
+| Ethereum | $1,548.65 | +1.09% |
+| Solana | $59.56 | +1.67% |
 
-**🚗 Car news:** [The Ferrari Enzo's Designer Just Teased His Next Supercar](https://www.motor1.com/news/819826/ken-okuyama-kode28-supercar-prototype-test-photos/)
+**🚗 Car news:** [Meet The Suzuki Hayabusa Prototype, A 1,200-Pound Gullwing Sports Car](https://www.motor1.com/news/820310/suzuki-hayabusa-concept-history/)
 
 **📜 On this day, 1094:** Al-Musta'li is installed as Fatimid caliph following the death of his father, Caliph al-Mustansir Billah, resulting in a revolt of his brother Nizar and a split of the Isma'ili movement when Nizar's followers form their Nizari movement. — [Al-Musta'li](https://en.wikipedia.org/wiki/Al-Musta'li)
 
