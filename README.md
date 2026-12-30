@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-29
+### 📅 Latest snapshot — 2026-12-30
 
-> *"The difference between winning and losing is most often not quitting."* — **Walt Disney**
+> *"Failure is feedback. Learn from it and move on."* — **Jack Butcher**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,093 | -1.11% |
-| Ethereum | $1,539.75 | -0.99% |
-| Solana | $59.31 | +0.16% |
+| Bitcoin | $48,873 | +1.21% |
+| Ethereum | $1,586.04 | +2.41% |
+| Solana | $60.46 | +1.68% |
 
-**🚗 Car news:** [Mitsubishi Isn't Ruling Out A Hybrid Off-Roader](https://www.motor1.com/news/820277/mitsubishi-pajero-phev-4wd/)
+**🚗 Car news:** [Ford Mustang GT Could Get Another 5.0-Liter V8 Update](https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/)
 
-**📜 On this day, 1094:** Al-Musta'li is installed as Fatimid caliph following the death of his father, Caliph al-Mustansir Billah, resulting in a revolt of his brother Nizar and a split of the Isma'ili movement when Nizar's followers form their Nizari movement. — [Al-Musta'li](https://en.wikipedia.org/wiki/Al-Musta'li)
+**📜 On this day, 534:** The second and final edition of the Code of Justinian comes into effect in the Byzantine Empire. — [534](https://en.wikipedia.org/wiki/534)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 
