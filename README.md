@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $48,873 | +1.21% |
-| Ethereum | $1,586.04 | +2.41% |
-| Solana | $60.46 | +1.68% |
+| Bitcoin | $48,975 | +2.03% |
+| Ethereum | $1,574.12 | +2.45% |
+| Solana | $59.4 | +0.53% |
 
-**🚗 Car news:** [Ford Mustang GT Could Get Another 5.0-Liter V8 Update](https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/)
+**🚗 Car news:** [Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem](https://www.motor1.com/news/820453/2027-range-rover-recall-suspension/)
 
 **📜 On this day, 534:** The second and final edition of the Code of Justinian comes into effect in the Byzantine Empire. — [534](https://en.wikipedia.org/wiki/534)
 
