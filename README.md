@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $51,035 | +4.69% |
-| Ethereum | $1,639.81 | +3.5% |
-| Solana | $61.26 | +1.19% |
+| Bitcoin | $49,344 | +0.95% |
+| Ethereum | $1,594.67 | +1.47% |
+| Solana | $59.93 | +1.04% |
 
-**🚗 Car news:** [Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships](https://www.motor1.com/news/820564/ford-europe-bronco-platform/)
+**🚗 Car news:** [BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'](https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/)
 
 **📜 On this day, 192:** Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193. — [AD 192](https://en.wikipedia.org/wiki/AD_192)
 

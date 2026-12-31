@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T11:48:54.686631+00:00",
+  "fetched_at": "2026-12-31T21:42:39.245703+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 51035,
-      "usd_24h_change": 4.69,
-      "usd_market_cap": 1026994258306.1744,
+      "usd": 49344,
+      "usd_24h_change": 0.95,
+      "usd_market_cap": 993183525030.0148,
       "spark": [
         59632.82,
         58890.49,
@@ -37,13 +37,13 @@
         48988.81,
         48039.53,
         49962.03,
-        51026.28
+        49352.51
       ]
     },
     "ethereum": {
-      "usd": 1639.81,
-      "usd_24h_change": 3.5,
-      "usd_market_cap": 200618976663.74387,
+      "usd": 1594.67,
+      "usd_24h_change": 1.47,
+      "usd_market_cap": 195111647740.2697,
       "spark": [
         1661.87,
         1645.41,
@@ -75,13 +75,13 @@
         1573.46,
         1536.58,
         1595.58,
-        1639.55
+        1594.93
       ]
     },
     "solana": {
-      "usd": 61.26,
-      "usd_24h_change": 1.19,
-      "usd_market_cap": 36574101626.594246,
+      "usd": 59.93,
+      "usd_24h_change": 1.04,
+      "usd_market_cap": 35773247553.32958,
       "spark": [
         72.41,
         70.46,
@@ -113,7 +113,7 @@
         60.04,
         59.3,
         60.37,
-        61.27
+        59.92
       ]
     }
   },
@@ -122,11 +122,11 @@
     "author": "Unknown"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships",
-    "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform/",
+    "headline": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+    "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
