@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T21:47:30.193199+00:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T11:48:54.686631+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 48975,
-      "usd_24h_change": 2.03,
-      "usd_market_cap": 985530629456.4108,
+      "usd": 51035,
+      "usd_24h_change": 4.69,
+      "usd_market_cap": 1026994258306.1744,
       "spark": [
-        59551.73,
         59632.82,
         58890.49,
         52885.58,
@@ -37,15 +36,15 @@
         49237.52,
         48988.81,
         48039.53,
-        48983.97
+        49962.03,
+        51026.28
       ]
     },
     "ethereum": {
-      "usd": 1574.12,
-      "usd_24h_change": 2.45,
-      "usd_market_cap": 192575278993.99878,
+      "usd": 1639.81,
+      "usd_24h_change": 3.5,
+      "usd_market_cap": 200618976663.74387,
       "spark": [
-        1663.67,
         1661.87,
         1645.41,
         1614.5,
@@ -75,15 +74,15 @@
         1577.57,
         1573.46,
         1536.58,
-        1574.12
+        1595.58,
+        1639.55
       ]
     },
     "solana": {
-      "usd": 59.4,
-      "usd_24h_change": 0.53,
-      "usd_market_cap": 35451522451.328285,
+      "usd": 61.26,
+      "usd_24h_change": 1.19,
+      "usd_market_cap": 36574101626.594246,
       "spark": [
-        72.48,
         72.41,
         70.46,
         68.79,
@@ -113,27 +112,28 @@
         59.75,
         60.04,
         59.3,
-        59.4
+        60.37,
+        61.27
       ]
     }
   },
   "quote": {
-    "text": "Failure is feedback. Learn from it and move on.",
-    "author": "Jack Butcher"
+    "text": "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.",
+    "author": "Unknown"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem",
-    "url": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension/",
+    "headline": "Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships",
+    "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 534,
-    "text": "The second and final edition of the Code of Justinian comes into effect in the Byzantine Empire.",
-    "title": "534",
-    "url": "https://en.wikipedia.org/wiki/534"
+    "year": 192,
+    "text": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193.",
+    "title": "AD 192",
+    "url": "https://en.wikipedia.org/wiki/AD_192"
   },
   "github": {
     "login": "Deadsunx",
