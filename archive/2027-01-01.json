@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T12:01:11.830084+00:00",
+  "fetched_at": "2027-01-01T21:57:02.824101+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 49420,
-      "usd_24h_change": -3.04,
-      "usd_market_cap": 994592289501.0906,
+      "usd": 47687,
+      "usd_24h_change": -3.43,
+      "usd_market_cap": 960148115431.8751,
       "spark": [
         58890.49,
         52885.58,
@@ -37,13 +37,13 @@
         48039.53,
         49962.03,
         49330.54,
-        49422.65
+        47679.4
       ]
     },
     "ethereum": {
-      "usd": 1612.35,
-      "usd_24h_change": -1.58,
-      "usd_market_cap": 197273460859.39624,
+      "usd": 1566.8,
+      "usd_24h_change": -1.73,
+      "usd_market_cap": 191817616082.30518,
       "spark": [
         1645.41,
         1614.5,
@@ -75,13 +75,13 @@
         1536.58,
         1595.58,
         1597.77,
-        1612.49
+        1567.99
       ]
     },
     "solana": {
-      "usd": 60.64,
-      "usd_24h_change": -1.1,
-      "usd_market_cap": 36198517630.49049,
+      "usd": 59.21,
+      "usd_24h_change": -1.14,
+      "usd_market_cap": 35365498043.62295,
       "spark": [
         70.46,
         68.79,
@@ -113,7 +113,7 @@
         59.3,
         60.37,
         59.75,
-        60.63
+        59.18
       ]
     }
   },
@@ -125,8 +125,8 @@
     "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
-    "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+    "headline": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+    "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {

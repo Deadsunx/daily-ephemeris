@@ -43,11 +43,11 @@ Only the Python standard library is used — nothing to install.
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $49,420 | -3.04% |
-| Ethereum | $1,612.35 | -1.58% |
-| Solana | $60.64 | -1.1% |
+| Bitcoin | $47,687 | -3.43% |
+| Ethereum | $1,566.8 | -1.73% |
+| Solana | $59.21 | -1.14% |
 
-**🚗 Car news:** [Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates](https://www.motor1.com/news/820592/trump-canada-auto-tariff/)
+**🚗 Car news:** [Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts](https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/)
 
 **📜 On this day, -153:** For the first time, Roman consuls begin their year in office on January 1. — [Roman consul](https://en.wikipedia.org/wiki/Roman_consul)
 
