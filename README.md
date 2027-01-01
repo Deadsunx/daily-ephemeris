@@ -35,21 +35,21 @@ python daily_update.py
 Only the Python standard library is used — nothing to install.
 
 <!-- LATEST:START -->
-### 📅 Latest snapshot — 2026-12-31
+### 📅 Latest snapshot — 2027-01-01
 
-> *"If the grass is greener on the other side, maybe that's because you're not taking good care of your grass."* — **Unknown**
+> *"Most people achieved their greatest success one step beyond what looked like their greatest failure."* — **Brian Tracy**
 
 **Crypto (USD)**
 
 | Coin | Price | 24h |
 | --- | --- | --- |
-| Bitcoin | $49,344 | +0.95% |
-| Ethereum | $1,594.67 | +1.47% |
-| Solana | $59.93 | +1.04% |
+| Bitcoin | $49,420 | -3.04% |
+| Ethereum | $1,612.35 | -1.58% |
+| Solana | $60.64 | -1.1% |
 
-**🚗 Car news:** [BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'](https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/)
+**🚗 Car news:** [Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates](https://www.motor1.com/news/820592/trump-canada-auto-tariff/)
 
-**📜 On this day, 192:** Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193. — [AD 192](https://en.wikipedia.org/wiki/AD_192)
+**📜 On this day, -153:** For the first time, Roman consuls begin their year in office on January 1. — [Roman consul](https://en.wikipedia.org/wiki/Roman_consul)
 
 **🐙 GitHub [@Deadsunx](https://github.com/Deadsunx):** 11 repos · 8 followers
 

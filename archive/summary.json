@@ -2347,5 +2347,18 @@
       "year": 192,
       "title": "AD 192"
     }
+  },
+  {
+    "date": "2027-01-01",
+    "quote": {
+      "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
+      "author": "Brian Tracy"
+    },
+    "nasa": null,
+    "car": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+    "onthisday": {
+      "year": -153,
+      "title": "Roman consul"
+    }
   }
 ]

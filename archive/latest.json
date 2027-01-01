@@ -1,13 +1,12 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T21:42:39.245703+00:00",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T12:01:11.830084+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 49344,
-      "usd_24h_change": 0.95,
-      "usd_market_cap": 993183525030.0148,
+      "usd": 49420,
+      "usd_24h_change": -3.04,
+      "usd_market_cap": 994592289501.0906,
       "spark": [
-        59632.82,
         58890.49,
         52885.58,
         45365.09,
@@ -37,15 +36,15 @@
         48988.81,
         48039.53,
         49962.03,
-        49352.51
+        49330.54,
+        49422.65
       ]
     },
     "ethereum": {
-      "usd": 1594.67,
-      "usd_24h_change": 1.47,
-      "usd_market_cap": 195111647740.2697,
+      "usd": 1612.35,
+      "usd_24h_change": -1.58,
+      "usd_market_cap": 197273460859.39624,
       "spark": [
-        1661.87,
         1645.41,
         1614.5,
         1412.19,
@@ -75,15 +74,15 @@
         1573.46,
         1536.58,
         1595.58,
-        1594.93
+        1597.77,
+        1612.49
       ]
     },
     "solana": {
-      "usd": 59.93,
-      "usd_24h_change": 1.04,
-      "usd_market_cap": 35773247553.32958,
+      "usd": 60.64,
+      "usd_24h_change": -1.1,
+      "usd_market_cap": 36198517630.49049,
       "spark": [
-        72.41,
         70.46,
         68.79,
         57.54,
@@ -113,27 +112,28 @@
         60.04,
         59.3,
         60.37,
-        59.92
+        59.75,
+        60.63
       ]
     }
   },
   "quote": {
-    "text": "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass.",
-    "author": "Unknown"
+    "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
+    "author": "Brian Tracy"
   },
   "nasa": {
-    "error": "HTTP Error 503: Service Unavailable"
+    "error": "The read operation timed out"
   },
   "car_news": {
-    "headline": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
-    "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+    "headline": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+    "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": 192,
-    "text": "Roman emperor Commodus is assassinated. He is followed by Pertinax, who becomes the first of the five emperors in 193.",
-    "title": "AD 192",
-    "url": "https://en.wikipedia.org/wiki/AD_192"
+    "year": -153,
+    "text": "For the first time, Roman consuls begin their year in office on January 1.",
+    "title": "Roman consul",
+    "url": "https://en.wikipedia.org/wiki/Roman_consul"
   },
   "github": {
     "login": "Deadsunx",
