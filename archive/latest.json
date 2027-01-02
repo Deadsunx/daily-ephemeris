@@ -1,13 +1,12 @@
 {
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T21:57:02.824101+00:00",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T10:59:55.870803+00:00",
   "crypto": {
     "bitcoin": {
-      "usd": 47687,
-      "usd_24h_change": -3.43,
-      "usd_market_cap": 960148115431.8751,
+      "usd": 47146,
+      "usd_24h_change": -4.78,
+      "usd_market_cap": 948182886729.2766,
       "spark": [
-        58890.49,
         52885.58,
         45365.09,
         43042.39,
@@ -37,15 +36,15 @@
         48039.53,
         49962.03,
         49330.54,
-        47679.4
+        47342.68,
+        47161.1
       ]
     },
     "ethereum": {
-      "usd": 1566.8,
-      "usd_24h_change": -1.73,
-      "usd_market_cap": 191817616082.30518,
+      "usd": 1525.55,
+      "usd_24h_change": -5.69,
+      "usd_market_cap": 186653314120.4427,
       "spark": [
-        1645.41,
         1614.5,
         1412.19,
         1328.51,
@@ -75,15 +74,15 @@
         1536.58,
         1595.58,
         1597.77,
-        1567.99
+        1549.32,
+        1525.55
       ]
     },
     "solana": {
-      "usd": 59.21,
-      "usd_24h_change": -1.14,
-      "usd_market_cap": 35365498043.62295,
+      "usd": 57.62,
+      "usd_24h_change": -5.4,
+      "usd_market_cap": 34393868765.339874,
       "spark": [
-        70.46,
         68.79,
         57.54,
         56.57,
@@ -113,27 +112,28 @@
         59.3,
         60.37,
         59.75,
-        59.18
+        58.6,
+        57.61
       ]
     }
   },
   "quote": {
-    "text": "Most people achieved their greatest success one step beyond what looked like their greatest failure.",
-    "author": "Brian Tracy"
+    "text": "The less people know, the more stubbornly they know it.",
+    "author": "Osho"
   },
   "nasa": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 503: Service Unavailable"
   },
   "car_news": {
-    "headline": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
-    "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems/",
+    "headline": "Toyota Tacoma Driver Swept Sideways By Raging Floodwater In California",
+    "url": "https://www.motor1.com/news/820608/toyota-tacoma-flood-road-crossing-video/",
     "source": "https://www.motor1.com/rss/news/all/"
   },
   "onthisday": {
-    "year": -153,
-    "text": "For the first time, Roman consuls begin their year in office on January 1.",
-    "title": "Roman consul",
-    "url": "https://en.wikipedia.org/wiki/Roman_consul"
+    "year": 69,
+    "text": "The Roman legions in Germania Superior refuse to swear loyalty to Galba. They rebel and proclaim Vitellius as emperor.",
+    "title": "AD 69",
+    "url": "https://en.wikipedia.org/wiki/AD_69"
   },
   "github": {
     "login": "Deadsunx",
